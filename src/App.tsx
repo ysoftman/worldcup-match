@@ -10,6 +10,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BallTournament } from "./components/BallTournament";
 import { BracketView } from "./components/BracketView";
 import { Champion } from "./components/Champion";
+import { DrawCeremony } from "./components/DrawCeremony";
 import { FifaRanking } from "./components/FifaRanking";
 import { GroupView } from "./components/GroupView";
 import { PenaltyShootout } from "./components/PenaltyShootout";
@@ -17,6 +18,7 @@ import { SquadModal } from "./components/SquadModal";
 import { TeamSelector } from "./components/TeamSelector";
 import { saveWinner, WinnerHistory } from "./components/WinnerHistory";
 import type { Country } from "./data/countries";
+import { type DrawEdition, getDrawEdition } from "./data/drawEditions";
 import type { Preset } from "./data/presets";
 import { ALL_PRESETS } from "./data/presets";
 import {
@@ -56,7 +58,14 @@ import {
 } from "./utils/tournament";
 import "./App.css";
 
-type Phase = "select" | "ball" | "penalty" | "group" | "knockout" | "finished";
+type Phase =
+	| "select"
+	| "draw"
+	| "ball"
+	| "penalty"
+	| "group"
+	| "knockout"
+	| "finished";
 
 // 골 카운트업 애니메이션 대기 시간 (ms)
 const SCORE_ANIM_DELAY = 2200;
@@ -114,6 +123,8 @@ function App() {
 	const [tournamentSize, setTournamentSize] = useState<TournamentSize>(32);
 	const [presetId, setPresetId] = useState<string | null>(null);
 	const [appliedPreset, setAppliedPreset] = useState<Preset | null>(null);
+	// 조 추첨을 거치는 대회 (2002~2022 프리셋)
+	const [drawEdition, setDrawEdition] = useState<DrawEdition | null>(null);
 	const [selectedTeams, setSelectedTeams] = useState<Country[]>(() =>
 		selectTeams(32),
 	);
@@ -198,21 +209,44 @@ function App() {
 		setPresetId(null);
 	}, []);
 
-	// 프리셋 적용 — 팀 로드와 동시에 카드 대회를 바로 시작한다.
-	const applyPreset = useCallback((preset: Preset) => {
-		const allTeams = preset.groups.flatMap((g) => g.teams);
-		setTournamentSize(preset.size);
-		setPresetId(preset.id);
-		setAppliedPreset(preset);
-		setSwapSelection(null);
-		setSelectedTeams(allTeams);
-		setGroups(createGroupsFromPreset(preset.groups));
-		setTeamFormations(randomFormations(allTeams));
-		setRounds([]);
-		setCurrentRoundIndex(-1);
-		setChampion(null);
-		setPhase("group");
-	}, []);
+	// 조편성으로 카드 대회 조별리그를 시작한다.
+	const startGroupStage = useCallback(
+		(presetGroups: { name: string; teams: Country[] }[]) => {
+			const allTeams = presetGroups.flatMap((g) => g.teams);
+			setSwapSelection(null);
+			setSelectedTeams(allTeams);
+			setGroups(createGroupsFromPreset(presetGroups));
+			setTeamFormations(randomFormations(allTeams));
+			setRounds([]);
+			setCurrentRoundIndex(-1);
+			setChampion(null);
+			setPhase("group");
+		},
+		[],
+	);
+
+	// 프리셋 적용 — 2002~2022 는 조 추첨부터, 나머지는 실제 조편성으로 바로 시작한다.
+	const applyPreset = useCallback(
+		(preset: Preset) => {
+			const edition = getDrawEdition(preset.id) ?? null;
+			setTournamentSize(preset.size);
+			setPresetId(preset.id);
+			setAppliedPreset(preset);
+			setDrawEdition(edition);
+			if (edition) {
+				setSwapSelection(null);
+				setSelectedTeams(preset.groups.flatMap((g) => g.teams));
+				setGroups([]);
+				setRounds([]);
+				setCurrentRoundIndex(-1);
+				setChampion(null);
+				setPhase("draw");
+				return;
+			}
+			startGroupStage(preset.groups);
+		},
+		[startGroupStage],
+	);
 
 	// TeamSelector에서 팀을 바꾸면 프리셋과 명단이 더 이상 일치하지
 	// 않으므로 프리셋을 해제한다.
@@ -232,6 +266,7 @@ function App() {
 			? createGroupsFromPreset(appliedPreset.groups)
 			: createGroups(shuffle(selectedTeams), tournamentSize);
 		if (!usePreset) setPresetId(null);
+		setDrawEdition(null);
 		setGroups(newGroups);
 		setTeamFormations(randomFormations(selectedTeams));
 		setRounds([]);
@@ -244,6 +279,7 @@ function App() {
 	const startBallTournament = useCallback(() => {
 		if (selectedTeams.length !== tournamentSize) return;
 		setSwapSelection(null);
+		setDrawEdition(null);
 		setGroups([]);
 		setRounds([]);
 		setCurrentRoundIndex(-1);
@@ -570,6 +606,7 @@ function App() {
 		setSelectedTeams(selectTeams(tournamentSize));
 		setAppliedPreset(null);
 		setPresetId(null);
+		setDrawEdition(null);
 		setGroups([]);
 		setRounds([]);
 		setCurrentRoundIndex(-1);
@@ -665,7 +702,9 @@ function App() {
 						const steps: Phase[] =
 							phase === "ball"
 								? ["select", "ball", "finished"]
-								: ["select", "group", "knockout", "finished"];
+								: drawEdition
+									? ["select", "draw", "group", "knockout", "finished"]
+									: ["select", "group", "knockout", "finished"];
 						const currentIdx = steps.indexOf(phase);
 						return steps.map((p, i) => (
 							<div
@@ -760,6 +799,19 @@ function App() {
 				<BallTournament
 					teams={selectedTeams}
 					onChampion={finishBallTournament}
+				/>
+			)}
+
+			{phase === "draw" && drawEdition && (
+				<DrawCeremony
+					key={drawEdition.presetId}
+					edition={drawEdition}
+					soundOn={soundOn}
+					onToggleSound={toggleSound}
+					onComplete={startGroupStage}
+					onUseActual={() => {
+						if (appliedPreset) startGroupStage(appliedPreset.groups);
+					}}
 				/>
 			)}
 

@@ -7,6 +7,7 @@
 		"dev": "bun ./index.html",
 		"build": "bun --bun tsc -b && bun scripts/build.ts",
 		"lint": "biome check .",
+		"test": "bun test",
 		"preview": "bunx --bun serve dist"
 	},
 	"dependencies": {

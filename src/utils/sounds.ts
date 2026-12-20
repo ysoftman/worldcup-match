@@ -164,6 +164,111 @@ export function playClick() {
 	};
 }
 
+// --- 조 추첨 효과음 (모두 합성, 기존 음소거 설정을 따른다) ---
+
+// 소음 버퍼는 한 번 만들어 재사용한다
+let noiseBuf: AudioBuffer | null = null;
+function getNoise(c: AudioContext): AudioBuffer {
+	if (noiseBuf) return noiseBuf;
+	const len = Math.floor(c.sampleRate * 1.5);
+	noiseBuf = c.createBuffer(1, len, c.sampleRate);
+	const data = noiseBuf.getChannelData(0);
+	for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+	return noiseBuf;
+}
+
+// 짧은 소음 한 조각 (필터 + 엔벨로프)
+function noiseBurst(
+	c: AudioContext,
+	at: number,
+	dur: number,
+	peak: number,
+	type: BiquadFilterType,
+	freq: number,
+	q = 1,
+) {
+	const src = c.createBufferSource();
+	src.buffer = getNoise(c);
+	const filter = c.createBiquadFilter();
+	filter.type = type;
+	filter.frequency.value = freq;
+	filter.Q.value = q;
+	const gain = c.createGain();
+	gain.gain.setValueAtTime(0.0001, at);
+	gain.gain.exponentialRampToValueAtTime(peak, at + Math.min(0.01, dur / 3));
+	gain.gain.exponentialRampToValueAtTime(0.0001, at + dur);
+	src.connect(filter).connect(gain).connect(c.destination);
+	src.start(at, Math.random() * 0.5);
+	src.stop(at + dur + 0.02);
+	src.onended = () => {
+		src.disconnect();
+		filter.disconnect();
+		gain.disconnect();
+	};
+}
+
+function tone(
+	c: AudioContext,
+	at: number,
+	freq: number,
+	dur: number,
+	peak: number,
+	type: OscillatorType = "sine",
+	endFreq?: number,
+) {
+	const osc = c.createOscillator();
+	const gain = c.createGain();
+	osc.type = type;
+	osc.frequency.setValueAtTime(freq, at);
+	if (endFreq) osc.frequency.exponentialRampToValueAtTime(endFreq, at + dur);
+	gain.gain.setValueAtTime(0.0001, at);
+	gain.gain.exponentialRampToValueAtTime(peak, at + 0.01);
+	gain.gain.exponentialRampToValueAtTime(0.0005, at + dur);
+	osc.connect(gain).connect(c.destination);
+	osc.start(at);
+	osc.stop(at + dur + 0.02);
+	osc.onended = () => {
+		osc.disconnect();
+		gain.disconnect();
+	};
+}
+
+/** 그릇 속 플라스틱 공들이 부딪히며 섞이는 소리 (~0.6초) */
+export function playBallShuffle() {
+	if (muted) return;
+	const c = getCtx();
+	const t0 = c.currentTime;
+	for (let i = 0; i < 9; i++) {
+		const at = t0 + i * 0.06 + Math.random() * 0.03;
+		noiseBurst(c, at, 0.035, 0.05, "bandpass", 2600 + Math.random() * 1800, 6);
+		tone(c, at, 900 + Math.random() * 700, 0.04, 0.015, "triangle");
+	}
+}
+
+/** 공을 비틀어 여는 '뽁' 소리 */
+export function playBallOpen() {
+	if (muted) return;
+	const c = getCtx();
+	const t0 = c.currentTime;
+	noiseBurst(c, t0, 0.05, 0.08, "highpass", 1800);
+	tone(c, t0, 520, 0.12, 0.12, "sine", 180);
+}
+
+/** 팀이 조에 들어갈 때: 밝은 화음 + 짧은 박수 */
+export function playDrawPlaced() {
+	if (muted) return;
+	const c = getCtx();
+	const t0 = c.currentTime;
+	// C5 → E5 → G5
+	tone(c, t0, 523.25, 0.22, 0.06);
+	tone(c, t0 + 0.06, 659.25, 0.22, 0.05);
+	tone(c, t0 + 0.12, 783.99, 0.3, 0.05);
+	for (let i = 0; i < 14; i++) {
+		const at = t0 + 0.05 + i * 0.045 + Math.random() * 0.03;
+		noiseBurst(c, at, 0.03, 0.025 * (1 - i / 16), "bandpass", 1500, 0.8);
+	}
+}
+
 // --- 배경음악 (BGM) ---
 // SFX mute와는 독립적. HTMLAudioElement 싱글턴으로 loop 재생.
 let bgmEl: HTMLAudioElement | null = null;

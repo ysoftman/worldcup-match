@@ -10,6 +10,7 @@ FIFA 212 member nations, group stage and knockout tournament simulation web app.
   - **Card tournament** (카드 대회) — group stage + knockout bracket with FIFA-ranking-based match simulation
   - **Bounce ball tournament** (바운스볼 대회) — physics-based knockout where balls drop through a funnel and exit order decides who advances each round (drag to stir)
 - Presets: 2002, 2006, 2010, 2014, 2018, 2022, 2026 World Cup, and a speculative 64-team 2030 draw
+- Group draw ceremony for the 2002–2022 presets (see below), with an option to start from the actual groups instead
 - Region-based random selection (Asia, Europe, Africa, Americas, Oceania, etc.)
 - Group stage with standings table and wildcard 3rd-place advancement (48-team)
 - Knockout bracket with visual connectors and final match circle layout
@@ -39,6 +40,17 @@ Match results are determined by a Poisson distribution based on FIFA ranking:
 4. Goals: random draw from Poisson distribution with strength as mean
 5. Knockout ties: penalty shootout with slight advantage to higher-ranked team
 
+## Group Draw (2002–2022 presets)
+
+Picking a 2002–2022 preset redraws its groups from scratch instead of loading the historical groups:
+
+- Pots: the 32 teams that actually qualified, split into four pots of eight by the FIFA ranking used at that draw (Nov 2001, Nov 2005, Oct 2009, Oct 2013, Oct 2017, Mar 2022). Hosts are always in pot 1. In 2022 the three teams still in play-offs at the draw (Wales, Costa Rica, Australia) stay in pot 4, as they were.
+- Fixed slots: hosts (and 2002/2006 holders France and Brazil) are placed before the draw, as in the real draws.
+- Rules: no two teams from the same pot in a group; each group has one or two UEFA teams and at most one team from any other confederation (Australia counts as OFC in 2006).
+- Procedure: each drawn team goes to the first group, A to H, that keeps the rules and leaves the rest of the draw solvable (checked by backtracking), as FIFA did in 2018 and 2022. Skipped groups are shown with the reason.
+- Presentation: a cartoon presenter draws balls from four bowls; pause, next ball, skip to end and redraw. Sound effects are synthesized with Web Audio and follow the global sound toggle, which is also on the draw screen.
+- Data: `src/data/drawEditions.ts`; draw logic and tests: `src/utils/draw.ts`, `src/utils/draw.test.ts`.
+
 ## Bounce Ball Tournament
 
 Rounds eliminate teams by ball-drop order rather than simulated matches:
@@ -64,6 +76,8 @@ Rounds eliminate teams by ball-drop order rather than simulated matches:
 bun install
 bun run dev
 bun run build
+# draw logic tests
+bun test
 ```
 
 ## Player Data

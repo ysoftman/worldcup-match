@@ -1,0 +1,474 @@
+/* Group draw ceremony: presenter + four pot bowls + group board. */
+
+.draw {
+	--pot-1: var(--accent);
+	--pot-1-ink: var(--accent-ink);
+	--pot-2: var(--text-muted);
+	--pot-2-ink: var(--bg-elev);
+	--pot-3: var(--border-strong);
+	--pot-3-ink: var(--text);
+	--pot-4: var(--bg-elev-2);
+	--pot-4-ink: var(--text-muted);
+}
+
+/* ---- Head: title + toolbar ---- */
+.draw-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: var(--sp-3);
+	margin: var(--sp-6) 0 var(--sp-4);
+	padding-bottom: var(--sp-2);
+	border-bottom: 1px solid var(--border);
+}
+
+.draw-title.section-title {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.draw-basis {
+	margin: var(--sp-1) 0 0;
+	font-size: var(--fs-sm);
+	color: var(--text-muted);
+}
+
+.draw-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--sp-2);
+}
+
+/* ---- Announcement ---- */
+.draw-announce {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--sp-3);
+	min-height: 44px;
+	margin-bottom: var(--sp-3);
+	padding: var(--sp-2) var(--sp-4);
+	font-weight: 600;
+}
+
+.draw-progress {
+	flex-shrink: 0;
+	font-family: var(--font-display);
+	font-size: var(--fs-lg);
+	color: var(--text-muted);
+}
+
+/* ---- Stage: presenter behind the bowls ---- */
+.draw-stage {
+	position: relative;
+	height: 290px;
+	margin-bottom: var(--sp-4);
+}
+
+.draw-presenter-wrap {
+	position: absolute;
+	bottom: 78px;
+	z-index: 1;
+	width: 150px;
+	transform: translateX(-50%);
+	transition: left 600ms var(--ease);
+}
+
+.presenter {
+	display: block;
+	width: 100%;
+	height: auto;
+	overflow: visible;
+}
+
+.presenter-arm {
+	transition: transform 380ms var(--ease);
+}
+
+.presenter-ball .ball-half {
+	transition: transform 260ms var(--ease);
+}
+
+.presenter-open .ball-top {
+	transform: translate(-4px, -7px) rotate(-28deg);
+}
+
+.presenter-open .ball-bottom {
+	transform: translate(3px, 5px) rotate(18deg);
+}
+
+.draw-bowls {
+	position: absolute;
+	right: 0;
+	bottom: var(--sp-3);
+	left: 0;
+	z-index: 2;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.draw-bowl-col {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--sp-1);
+}
+
+/* glass bowl: flat rim on top, rounded belly */
+.draw-bowl {
+	display: flex;
+	flex-wrap: wrap-reverse;
+	align-content: flex-start;
+	justify-content: center;
+	gap: 2px;
+	width: min(156px, 92%);
+	height: 104px;
+	padding: var(--sp-2) var(--sp-2) var(--sp-3);
+	background: color-mix(in srgb, var(--bg-elev-2) 72%, transparent);
+	border: 2px solid var(--border-strong);
+	border-radius: 10px 10px 50% 50% / 10px 10px 42% 42%;
+	backdrop-filter: blur(1px);
+}
+
+.draw-bowl-col.is-active .draw-bowl {
+	border-color: var(--accent);
+	background: color-mix(in srgb, var(--accent-soft) 60%, var(--bg-elev-2));
+}
+
+.draw-bowl.is-shaking {
+	animation: draw-shake 160ms linear infinite;
+}
+
+@keyframes draw-shake {
+	0%,
+	100% {
+		transform: translateX(0) rotate(0);
+	}
+	25% {
+		transform: translateX(-2px) rotate(-1.2deg);
+	}
+	75% {
+		transform: translateX(2px) rotate(1.2deg);
+	}
+}
+
+.draw-ball {
+	display: grid;
+	place-items: center;
+	width: 26px;
+	height: 26px;
+	font-size: 15px;
+	line-height: 1;
+	background: var(--bg-elev);
+	border: 1.5px solid var(--border-strong);
+	border-radius: 50%;
+}
+
+.draw-ball.pot-1 {
+	border-color: var(--accent);
+}
+
+.draw-bowl.is-shaking .draw-ball:nth-child(odd) {
+	animation: draw-jiggle 120ms linear infinite alternate;
+}
+
+@keyframes draw-jiggle {
+	to {
+		transform: translateY(-3px);
+	}
+}
+
+.draw-bowl-label {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--sp-1);
+	font-family: var(--font-display);
+	font-size: var(--fs-md);
+	font-weight: 600;
+	text-transform: uppercase;
+	color: var(--text-muted);
+}
+
+.draw-bowl-label .num {
+	min-width: 20px;
+	padding: 0 6px;
+	font-size: var(--fs-xs);
+	text-align: center;
+	background: var(--bg-elev-2);
+	border-radius: var(--r-pill);
+}
+
+.draw-bowl-col.is-active .draw-bowl-label {
+	color: var(--accent-text);
+}
+
+/* ---- Revealed slip ---- */
+.draw-reveal {
+	position: absolute;
+	top: 40%;
+	left: 50%;
+	z-index: 5;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2px;
+	min-width: 210px;
+	max-width: min(320px, 90%);
+	padding: var(--sp-3) var(--sp-5);
+	text-align: center;
+	background: var(--bg-elev);
+	border: 2px solid var(--accent);
+	border-radius: var(--r);
+	box-shadow: var(--shadow-pop);
+	transform: translate(-50%, -50%);
+	animation: draw-reveal-in 320ms var(--ease);
+	transition:
+		transform 600ms cubic-bezier(0.55, 0, 0.75, 0.2),
+		opacity 600ms ease-in;
+}
+
+.draw-reveal.is-flying {
+	opacity: 0.35;
+}
+
+@keyframes draw-reveal-in {
+	from {
+		opacity: 0;
+		transform: translate(-50%, -30%) scale(0.4);
+	}
+	to {
+		opacity: 1;
+		transform: translate(-50%, -50%) scale(1);
+	}
+}
+
+.draw-reveal-flag {
+	font-size: 2.75rem;
+	line-height: 1.1;
+}
+
+.draw-reveal-name {
+	font-family: var(--font-display);
+	font-size: var(--fs-xl);
+	font-weight: 700;
+	line-height: 1.1;
+}
+
+.draw-reveal-meta {
+	font-size: var(--fs-sm);
+	color: var(--text-muted);
+}
+
+.draw-skips {
+	margin: var(--sp-1) 0 0;
+	padding: 0;
+	list-style: none;
+	font-size: var(--fs-xs);
+	color: var(--text-muted);
+}
+
+.draw-reveal-to {
+	margin-top: var(--sp-1);
+	font-family: var(--font-display);
+	font-size: var(--fs-lg);
+	font-weight: 700;
+	color: var(--accent-text);
+}
+
+/* ---- Group board ---- */
+.draw-board {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: var(--sp-3);
+}
+
+.draw-group {
+	padding: var(--sp-3);
+}
+
+.draw-group-name {
+	margin: 0 0 var(--sp-2);
+	font-family: var(--font-display);
+	font-size: var(--fs-lg);
+	font-weight: 700;
+	color: var(--accent-text);
+	text-transform: uppercase;
+}
+
+.draw-slots {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.draw-slot {
+	display: grid;
+	grid-template-columns: 20px 24px minmax(0, 1fr) auto;
+	align-items: center;
+	gap: var(--sp-2);
+	height: 34px;
+	padding: 0 var(--sp-1);
+	border-radius: 6px;
+	border-bottom: 1px solid var(--border);
+}
+
+.draw-slot:last-child {
+	border-bottom: 0;
+}
+
+.draw-slot-pot {
+	display: grid;
+	place-items: center;
+	width: 18px;
+	height: 18px;
+	font-size: var(--fs-xs);
+	font-weight: 600;
+	border-radius: 50%;
+}
+
+.draw-slot.pot-1 .draw-slot-pot {
+	background: var(--pot-1);
+	color: var(--pot-1-ink);
+}
+
+.draw-slot.pot-2 .draw-slot-pot {
+	background: var(--pot-2);
+	color: var(--pot-2-ink);
+}
+
+.draw-slot.pot-3 .draw-slot-pot {
+	background: var(--pot-3);
+	color: var(--pot-3-ink);
+}
+
+.draw-slot.pot-4 .draw-slot-pot {
+	background: var(--pot-4);
+	color: var(--pot-4-ink);
+	box-shadow: inset 0 0 0 1px var(--border-strong);
+}
+
+.draw-slot-flag {
+	font-size: 18px;
+	line-height: 1;
+}
+
+.draw-slot-name {
+	overflow: hidden;
+	font-weight: 500;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.draw-slot-empty {
+	grid-column: 2 / -1;
+	color: var(--text-faint);
+}
+
+.draw-slot-rank {
+	font-size: var(--fs-xs);
+	color: var(--text-faint);
+}
+
+.draw-slot-role {
+	padding: 1px 8px;
+	font-size: var(--fs-xs);
+	font-weight: 600;
+	white-space: nowrap;
+	color: var(--accent-text);
+	background: var(--accent-soft);
+	border-radius: var(--r-pill);
+}
+
+.draw-slot.is-target {
+	box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+
+.draw-slot.is-new {
+	animation: draw-slot-flash 1.2s var(--ease);
+}
+
+@keyframes draw-slot-flash {
+	from {
+		background: var(--accent-soft);
+		box-shadow: inset 0 0 0 1.5px var(--accent);
+	}
+	to {
+		background: transparent;
+		box-shadow: none;
+	}
+}
+
+@media (max-width: 1024px) {
+	.draw-board {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 768px) {
+	.draw-stage {
+		height: 240px;
+	}
+
+	.draw-presenter-wrap {
+		bottom: 70px;
+		width: 104px;
+	}
+
+	.draw-bowl {
+		height: 92px;
+		padding: var(--sp-1) var(--sp-1) var(--sp-2);
+	}
+
+	.draw-ball {
+		width: 20px;
+		height: 20px;
+		font-size: 12px;
+	}
+
+	.draw-bowl-label {
+		font-size: var(--fs-sm);
+	}
+
+	.draw-reveal {
+		top: 34%;
+		min-width: 140px;
+		max-width: 62%;
+		padding: var(--sp-2) var(--sp-3);
+	}
+
+	.draw-reveal-flag {
+		font-size: 1.75rem;
+	}
+
+	.draw-reveal-name {
+		font-size: var(--fs-lg);
+	}
+
+	.draw-reveal-meta,
+	.draw-reveal-to {
+		font-size: var(--fs-xs);
+	}
+}
+
+@media (max-width: 480px) {
+	.draw-board {
+		gap: var(--sp-2);
+	}
+
+	.draw-group {
+		padding: var(--sp-2);
+	}
+
+	.draw-slot {
+		grid-template-columns: 18px 20px minmax(0, 1fr);
+		gap: var(--sp-1);
+		font-size: var(--fs-sm);
+	}
+
+	.draw-slot-rank,
+	.draw-slot-role {
+		display: none;
+	}
+}

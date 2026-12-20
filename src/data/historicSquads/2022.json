@@ -1,0 +1,5979 @@
+{
+	"AR": {
+		"coach": "Lionel Scaloni",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Franco Armani",
+				"age": 36,
+				"caps": 18
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Juan Foyth",
+				"age": 24,
+				"caps": 16
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Nicolás Tagliafico",
+				"age": 30,
+				"caps": 42
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Gonzalo Montiel",
+				"age": 25,
+				"caps": 18
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Leandro Paredes",
+				"age": 28,
+				"caps": 46
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Germán Pezzella",
+				"age": 31,
+				"caps": 32
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Rodrigo De Paul",
+				"age": 28,
+				"caps": 44
+			},
+			{
+				"no": 8,
+				"pos": "DF",
+				"name": "Marcos Acuña",
+				"age": 31,
+				"caps": 43
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Julián Alvarez",
+				"age": 22,
+				"caps": 12
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Lionel Messi",
+				"age": 35,
+				"caps": 165
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Ángel Di María",
+				"age": 34,
+				"caps": 124
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Gerónimo Rulli",
+				"age": 30,
+				"caps": 4
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Cristian Romero",
+				"age": 24,
+				"caps": 12
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Exequiel Palacios",
+				"age": 24,
+				"caps": 20
+			},
+			{
+				"no": 15,
+				"pos": "FW",
+				"name": "Ángel Correa",
+				"age": 27,
+				"caps": 22
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Thiago Almada",
+				"age": 21,
+				"caps": 1
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Papu Gómez",
+				"age": 34,
+				"caps": 15
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Guido Rodríguez",
+				"age": 28,
+				"caps": 26
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Nicolás Otamendi",
+				"age": 34,
+				"caps": 93
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Alexis Mac Allister",
+				"age": 23,
+				"caps": 8
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Paulo Dybala",
+				"age": 29,
+				"caps": 34
+			},
+			{
+				"no": 22,
+				"pos": "FW",
+				"name": "Lautaro Martínez",
+				"age": 25,
+				"caps": 40
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Emiliano Martínez",
+				"age": 30,
+				"caps": 19
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Enzo Fernández",
+				"age": 21,
+				"caps": 3
+			},
+			{
+				"no": 25,
+				"pos": "DF",
+				"name": "Lisandro Martínez",
+				"age": 24,
+				"caps": 10
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "Nahuel Molina",
+				"age": 24,
+				"caps": 20
+			}
+		]
+	},
+	"AU": {
+		"coach": "Graham Arnold",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Mathew Ryan",
+				"age": 30,
+				"caps": 75
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Miloš Degenek",
+				"age": 28,
+				"caps": 38
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Nathaniel Atkinson",
+				"age": 23,
+				"caps": 5
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Kye Rowles",
+				"age": 24,
+				"caps": 3
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Fran Karačić",
+				"age": 26,
+				"caps": 11
+			},
+			{
+				"no": 6,
+				"pos": "FW",
+				"name": "Marco Tilio",
+				"age": 21,
+				"caps": 5
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Mathew Leckie",
+				"age": 31,
+				"caps": 73
+			},
+			{
+				"no": 8,
+				"pos": "DF",
+				"name": "Bailey Wright",
+				"age": 30,
+				"caps": 27
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Jamie Maclaren",
+				"age": 29,
+				"caps": 26
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Ajdin Hrustic",
+				"age": 26,
+				"caps": 20
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Awer Mabil",
+				"age": 27,
+				"caps": 29
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Andrew Redmayne",
+				"age": 33,
+				"caps": 4
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Aaron Mooy",
+				"age": 32,
+				"caps": 53
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Riley McGree",
+				"age": 24,
+				"caps": 11
+			},
+			{
+				"no": 15,
+				"pos": "FW",
+				"name": "Mitchell Duke",
+				"age": 31,
+				"caps": 21
+			},
+			{
+				"no": 16,
+				"pos": "DF",
+				"name": "Aziz Behich",
+				"age": 31,
+				"caps": 53
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Cameron Devlin",
+				"age": 24,
+				"caps": 1
+			},
+			{
+				"no": 18,
+				"pos": "GK",
+				"name": "Danny Vukovic",
+				"age": 37,
+				"caps": 4
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Harry Souttar",
+				"age": 24,
+				"caps": 10
+			},
+			{
+				"no": 20,
+				"pos": "DF",
+				"name": "Thomas Deng",
+				"age": 25,
+				"caps": 2
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Garang Kuol",
+				"age": 18,
+				"caps": 1
+			},
+			{
+				"no": 22,
+				"pos": "MF",
+				"name": "Jackson Irvine",
+				"age": 29,
+				"caps": 49
+			},
+			{
+				"no": 23,
+				"pos": "FW",
+				"name": "Craig Goodwin",
+				"age": 30,
+				"caps": 10
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Joel King",
+				"age": 22,
+				"caps": 4
+			},
+			{
+				"no": 25,
+				"pos": "FW",
+				"name": "Jason Cummings",
+				"age": 27,
+				"caps": 1
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Keanu Baccus",
+				"age": 24,
+				"caps": 1
+			}
+		]
+	},
+	"BE": {
+		"coach": "Roberto Martínez",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Thibaut Courtois",
+				"age": 30,
+				"caps": 97
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Toby Alderweireld",
+				"age": 33,
+				"caps": 124
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Arthur Theate",
+				"age": 22,
+				"caps": 4
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Wout Faes",
+				"age": 24,
+				"caps": 1
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Jan Vertonghen",
+				"age": 35,
+				"caps": 142
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Axel Witsel",
+				"age": 33,
+				"caps": 127
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Kevin De Bruyne",
+				"age": 31,
+				"caps": 94
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Youri Tielemans",
+				"age": 25,
+				"caps": 55
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Romelu Lukaku",
+				"age": 29,
+				"caps": 102
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Eden Hazard",
+				"age": 31,
+				"caps": 123
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Yannick Carrasco",
+				"age": 29,
+				"caps": 60
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Simon Mignolet",
+				"age": 34,
+				"caps": 35
+			},
+			{
+				"no": 13,
+				"pos": "GK",
+				"name": "Koen Casteels",
+				"age": 30,
+				"caps": 4
+			},
+			{
+				"no": 14,
+				"pos": "FW",
+				"name": "Dries Mertens",
+				"age": 35,
+				"caps": 107
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Thomas Meunier",
+				"age": 31,
+				"caps": 59
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Thorgan Hazard",
+				"age": 29,
+				"caps": 45
+			},
+			{
+				"no": 17,
+				"pos": "FW",
+				"name": "Leandro Trossard",
+				"age": 27,
+				"caps": 21
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Amadou Onana",
+				"age": 21,
+				"caps": 2
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Leander Dendoncker",
+				"age": 27,
+				"caps": 29
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Hans Vanaken",
+				"age": 30,
+				"caps": 23
+			},
+			{
+				"no": 21,
+				"pos": "MF",
+				"name": "Timothy Castagne",
+				"age": 26,
+				"caps": 26
+			},
+			{
+				"no": 22,
+				"pos": "FW",
+				"name": "Charles De Ketelaere",
+				"age": 21,
+				"caps": 10
+			},
+			{
+				"no": 23,
+				"pos": "FW",
+				"name": "Michy Batshuayi",
+				"age": 29,
+				"caps": 48
+			},
+			{
+				"no": 24,
+				"pos": "FW",
+				"name": "Loïs Openda",
+				"age": 22,
+				"caps": 5
+			},
+			{
+				"no": 25,
+				"pos": "FW",
+				"name": "Jérémy Doku",
+				"age": 20,
+				"caps": 11
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "Zeno Debast",
+				"age": 19,
+				"caps": 3
+			}
+		]
+	},
+	"BR": {
+		"coach": "Tite",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Alisson",
+				"age": 30,
+				"caps": 57
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Danilo",
+				"age": 31,
+				"caps": 46
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Thiago Silva",
+				"age": 38,
+				"caps": 109
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Marquinhos",
+				"age": 28,
+				"caps": 71
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Casemiro",
+				"age": 30,
+				"caps": 65
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Alex Sandro",
+				"age": 31,
+				"caps": 37
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Lucas Paquetá",
+				"age": 25,
+				"caps": 35
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Fred",
+				"age": 29,
+				"caps": 28
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Richarlison",
+				"age": 25,
+				"caps": 38
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Neymar",
+				"age": 30,
+				"caps": 121
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Raphinha",
+				"age": 25,
+				"caps": 11
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Weverton",
+				"age": 34,
+				"caps": 8
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Dani Alves",
+				"age": 39,
+				"caps": 124
+			},
+			{
+				"no": 14,
+				"pos": "DF",
+				"name": "Éder Militão",
+				"age": 24,
+				"caps": 23
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Fabinho",
+				"age": 29,
+				"caps": 28
+			},
+			{
+				"no": 16,
+				"pos": "DF",
+				"name": "Alex Telles",
+				"age": 29,
+				"caps": 8
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Bruno Guimarães",
+				"age": 25,
+				"caps": 8
+			},
+			{
+				"no": 18,
+				"pos": "FW",
+				"name": "Gabriel Jesus",
+				"age": 25,
+				"caps": 56
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Antony",
+				"age": 22,
+				"caps": 11
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Vinícius Júnior",
+				"age": 22,
+				"caps": 16
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Rodrygo",
+				"age": 21,
+				"caps": 7
+			},
+			{
+				"no": 22,
+				"pos": "MF",
+				"name": "Éverton Ribeiro",
+				"age": 33,
+				"caps": 21
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Ederson",
+				"age": 29,
+				"caps": 18
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Bremer",
+				"age": 25,
+				"caps": 1
+			},
+			{
+				"no": 25,
+				"pos": "FW",
+				"name": "Pedro",
+				"age": 25,
+				"caps": 2
+			},
+			{
+				"no": 26,
+				"pos": "FW",
+				"name": "Gabriel Martinelli",
+				"age": 21,
+				"caps": 3
+			}
+		]
+	},
+	"CA": {
+		"coach": "John Herdman",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Dayne St. Clair",
+				"age": 25,
+				"caps": 2
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Alistair Johnston",
+				"age": 24,
+				"caps": 30
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Sam Adekugbe",
+				"age": 27,
+				"caps": 34
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Kamal Miller",
+				"age": 25,
+				"caps": 29
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Steven Vitória",
+				"age": 35,
+				"caps": 35
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Samuel Piette",
+				"age": 28,
+				"caps": 66
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Stephen Eustáquio",
+				"age": 25,
+				"caps": 26
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Liam Fraser",
+				"age": 24,
+				"caps": 15
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Lucas Cavallini",
+				"age": 29,
+				"caps": 34
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Junior Hoilett",
+				"age": 32,
+				"caps": 50
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Tajon Buchanan",
+				"age": 23,
+				"caps": 26
+			},
+			{
+				"no": 12,
+				"pos": "FW",
+				"name": "Iké Ugbo",
+				"age": 24,
+				"caps": 8
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Atiba Hutchinson",
+				"age": 39,
+				"caps": 98
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Mark-Anthony Kaye",
+				"age": 27,
+				"caps": 38
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Ismaël Koné",
+				"age": 20,
+				"caps": 6
+			},
+			{
+				"no": 16,
+				"pos": "GK",
+				"name": "James Pantemis",
+				"age": 25,
+				"caps": 0
+			},
+			{
+				"no": 17,
+				"pos": "FW",
+				"name": "Cyle Larin",
+				"age": 27,
+				"caps": 55
+			},
+			{
+				"no": 18,
+				"pos": "GK",
+				"name": "Milan Borjan",
+				"age": 35,
+				"caps": 68
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Alphonso Davies",
+				"age": 22,
+				"caps": 34
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Jonathan David",
+				"age": 22,
+				"caps": 35
+			},
+			{
+				"no": 21,
+				"pos": "MF",
+				"name": "Jonathan Osorio",
+				"age": 30,
+				"caps": 57
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "Richie Laryea",
+				"age": 27,
+				"caps": 34
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Liam Millar",
+				"age": 23,
+				"caps": 16
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "David Wotherspoon",
+				"age": 32,
+				"caps": 10
+			},
+			{
+				"no": 25,
+				"pos": "DF",
+				"name": "Derek Cornelius",
+				"age": 24,
+				"caps": 14
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "Joel Waterman",
+				"age": 26,
+				"caps": 2
+			}
+		]
+	},
+	"CH": {
+		"coach": "Murat Yakin",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Yann Sommer",
+				"age": 33,
+				"caps": 77
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Edimilson Fernandes",
+				"age": 26,
+				"caps": 22
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Silvan Widmer",
+				"age": 29,
+				"caps": 34
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Nico Elvedi",
+				"age": 26,
+				"caps": 41
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Manuel Akanji",
+				"age": 27,
+				"caps": 43
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Denis Zakaria",
+				"age": 26,
+				"caps": 43
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Breel Embolo",
+				"age": 25,
+				"caps": 59
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Remo Freuler",
+				"age": 30,
+				"caps": 49
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Haris Seferovic",
+				"age": 30,
+				"caps": 89
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Granit Xhaka",
+				"age": 30,
+				"caps": 107
+			},
+			{
+				"no": 11,
+				"pos": "DF",
+				"name": "Renato Steffen",
+				"age": 31,
+				"caps": 28
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Jonas Omlin",
+				"age": 28,
+				"caps": 4
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Ricardo Rodriguez",
+				"age": 30,
+				"caps": 100
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Michel Aebischer",
+				"age": 25,
+				"caps": 12
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Djibril Sow",
+				"age": 25,
+				"caps": 32
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Christian Fassnacht",
+				"age": 29,
+				"caps": 16
+			},
+			{
+				"no": 17,
+				"pos": "FW",
+				"name": "Rubén Vargas",
+				"age": 24,
+				"caps": 27
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Eray Cömert",
+				"age": 24,
+				"caps": 10
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Noah Okafor",
+				"age": 22,
+				"caps": 9
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Fabian Frei",
+				"age": 33,
+				"caps": 22
+			},
+			{
+				"no": 21,
+				"pos": "GK",
+				"name": "Gregor Kobel",
+				"age": 24,
+				"caps": 3
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "Fabian Schär",
+				"age": 30,
+				"caps": 73
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Xherdan Shaqiri",
+				"age": 31,
+				"caps": 109
+			},
+			{
+				"no": 24,
+				"pos": "GK",
+				"name": "Philipp Köhn",
+				"age": 24,
+				"caps": 0
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Fabian Rieder",
+				"age": 20,
+				"caps": 0
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Ardon Jashari",
+				"age": 20,
+				"caps": 1
+			}
+		]
+	},
+	"CM": {
+		"coach": "Rigobert Song",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Simon Ngapandouetnbu",
+				"age": 19,
+				"caps": 0
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Jerome Ngom Mbekeli",
+				"age": 24,
+				"caps": 2
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Nicolas Nkoulou",
+				"age": 32,
+				"caps": 79
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Christopher Wooh",
+				"age": 21,
+				"caps": 4
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Gaël Ondoua",
+				"age": 27,
+				"caps": 4
+			},
+			{
+				"no": 6,
+				"pos": "FW",
+				"name": "Moumi Ngamaleu",
+				"age": 28,
+				"caps": 42
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Georges-Kévin Nkoudou",
+				"age": 27,
+				"caps": 3
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "André-Frank Zambo Anguissa",
+				"age": 27,
+				"caps": 44
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Jean-Pierre Nsame",
+				"age": 29,
+				"caps": 4
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Vincent Aboubakar",
+				"age": 30,
+				"caps": 92
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Christian Bassogog",
+				"age": 27,
+				"caps": 44
+			},
+			{
+				"no": 12,
+				"pos": "FW",
+				"name": "Karl Toko Ekambi",
+				"age": 30,
+				"caps": 52
+			},
+			{
+				"no": 13,
+				"pos": "FW",
+				"name": "Eric Maxim Choupo-Moting",
+				"age": 33,
+				"caps": 70
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Samuel Gouet",
+				"age": 24,
+				"caps": 22
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Pierre Kunde",
+				"age": 27,
+				"caps": 33
+			},
+			{
+				"no": 16,
+				"pos": "GK",
+				"name": "Devis Epassy",
+				"age": 29,
+				"caps": 5
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "Olivier Mbaizo",
+				"age": 25,
+				"caps": 11
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Martin Hongla",
+				"age": 24,
+				"caps": 20
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Collins Fai",
+				"age": 30,
+				"caps": 53
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Bryan Mbeumo",
+				"age": 23,
+				"caps": 4
+			},
+			{
+				"no": 21,
+				"pos": "DF",
+				"name": "Jean-Charles Castelletto",
+				"age": 27,
+				"caps": 15
+			},
+			{
+				"no": 22,
+				"pos": "MF",
+				"name": "Olivier Ntcham",
+				"age": 26,
+				"caps": 4
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "André Onana",
+				"age": 26,
+				"caps": 34
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Enzo Ebosse",
+				"age": 23,
+				"caps": 3
+			},
+			{
+				"no": 25,
+				"pos": "DF",
+				"name": "Nouhou Tolo",
+				"age": 25,
+				"caps": 19
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Souaibou Marou",
+				"age": 21,
+				"caps": 3
+			}
+		]
+	},
+	"CR": {
+		"coach": "Luis Fernando Suárez",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Keylor Navas",
+				"age": 35,
+				"caps": 107
+			},
+			{
+				"no": 2,
+				"pos": "MF",
+				"name": "Daniel Chacón",
+				"age": 21,
+				"caps": 8
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Juan Pablo Vargas",
+				"age": 27,
+				"caps": 12
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Keysher Fuller",
+				"age": 28,
+				"caps": 31
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Celso Borges",
+				"age": 34,
+				"caps": 155
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Óscar Duarte",
+				"age": 33,
+				"caps": 71
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Anthony Contreras",
+				"age": 22,
+				"caps": 9
+			},
+			{
+				"no": 8,
+				"pos": "DF",
+				"name": "Bryan Oviedo",
+				"age": 32,
+				"caps": 76
+			},
+			{
+				"no": 9,
+				"pos": "MF",
+				"name": "Jewison Bennette",
+				"age": 18,
+				"caps": 7
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Bryan Ruiz",
+				"age": 37,
+				"caps": 146
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Johan Venegas",
+				"age": 33,
+				"caps": 82
+			},
+			{
+				"no": 12,
+				"pos": "FW",
+				"name": "Joel Campbell",
+				"age": 30,
+				"caps": 119
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Gerson Torres",
+				"age": 25,
+				"caps": 13
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Youstin Salas",
+				"age": 26,
+				"caps": 4
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Francisco Calvo",
+				"age": 30,
+				"caps": 75
+			},
+			{
+				"no": 16,
+				"pos": "DF",
+				"name": "Carlos Martínez",
+				"age": 23,
+				"caps": 7
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Yeltsin Tejeda",
+				"age": 30,
+				"caps": 73
+			},
+			{
+				"no": 18,
+				"pos": "GK",
+				"name": "Esteban Alvarado",
+				"age": 33,
+				"caps": 25
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Kendall Waston",
+				"age": 34,
+				"caps": 63
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Brandon Aguilera",
+				"age": 19,
+				"caps": 4
+			},
+			{
+				"no": 21,
+				"pos": "MF",
+				"name": "Douglas López",
+				"age": 24,
+				"caps": 3
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "Rónald Matarrita",
+				"age": 28,
+				"caps": 52
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Patrick Sequeira",
+				"age": 23,
+				"caps": 2
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Roan Wilson",
+				"age": 20,
+				"caps": 3
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Anthony Hernández",
+				"age": 21,
+				"caps": 3
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Álvaro Zamora",
+				"age": 20,
+				"caps": 3
+			}
+		]
+	},
+	"DE": {
+		"coach": "Hans-Dieter Flick",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Manuel Neuer",
+				"age": 36,
+				"caps": 114
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Antonio Rüdiger",
+				"age": 29,
+				"caps": 54
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "David Raum",
+				"age": 24,
+				"caps": 12
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Matthias Ginter",
+				"age": 28,
+				"caps": 47
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Thilo Kehrer",
+				"age": 26,
+				"caps": 23
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Joshua Kimmich",
+				"age": 27,
+				"caps": 71
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Kai Havertz",
+				"age": 23,
+				"caps": 31
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Leon Goretzka",
+				"age": 27,
+				"caps": 45
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Niclas Füllkrug",
+				"age": 29,
+				"caps": 1
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Serge Gnabry",
+				"age": 27,
+				"caps": 36
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Mario Götze",
+				"age": 30,
+				"caps": 63
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Kevin Trapp",
+				"age": 32,
+				"caps": 6
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Thomas Müller",
+				"age": 33,
+				"caps": 118
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Jamal Musiala",
+				"age": 19,
+				"caps": 17
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Niklas Süle",
+				"age": 27,
+				"caps": 42
+			},
+			{
+				"no": 16,
+				"pos": "DF",
+				"name": "Lukas Klostermann",
+				"age": 26,
+				"caps": 19
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Julian Brandt",
+				"age": 26,
+				"caps": 39
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Jonas Hofmann",
+				"age": 30,
+				"caps": 17
+			},
+			{
+				"no": 19,
+				"pos": "MF",
+				"name": "Leroy Sané",
+				"age": 26,
+				"caps": 48
+			},
+			{
+				"no": 20,
+				"pos": "DF",
+				"name": "Christian Günter",
+				"age": 29,
+				"caps": 7
+			},
+			{
+				"no": 21,
+				"pos": "MF",
+				"name": "İlkay Gündoğan",
+				"age": 32,
+				"caps": 63
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Marc-André ter Stegen",
+				"age": 30,
+				"caps": 30
+			},
+			{
+				"no": 23,
+				"pos": "DF",
+				"name": "Nico Schlotterbeck",
+				"age": 22,
+				"caps": 6
+			},
+			{
+				"no": 24,
+				"pos": "FW",
+				"name": "Karim Adeyemi",
+				"age": 20,
+				"caps": 4
+			},
+			{
+				"no": 25,
+				"pos": "DF",
+				"name": "Armel Bella-Kotchap",
+				"age": 20,
+				"caps": 2
+			},
+			{
+				"no": 26,
+				"pos": "FW",
+				"name": "Youssoufa Moukoko",
+				"age": 18,
+				"caps": 1
+			}
+		]
+	},
+	"DK": {
+		"coach": "Kasper Hjulmand",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Kasper Schmeichel",
+				"age": 36,
+				"caps": 86
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Joachim Andersen",
+				"age": 26,
+				"caps": 19
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Victor Nelsson",
+				"age": 24,
+				"caps": 7
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Simon Kjær",
+				"age": 33,
+				"caps": 121
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Joakim Mæhle",
+				"age": 25,
+				"caps": 31
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Andreas Christensen",
+				"age": 26,
+				"caps": 58
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Mathias Jensen",
+				"age": 26,
+				"caps": 20
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Thomas Delaney",
+				"age": 31,
+				"caps": 71
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Martin Braithwaite",
+				"age": 31,
+				"caps": 62
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Christian Eriksen",
+				"age": 30,
+				"caps": 117
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Andreas Skov Olsen",
+				"age": 22,
+				"caps": 23
+			},
+			{
+				"no": 12,
+				"pos": "FW",
+				"name": "Kasper Dolberg",
+				"age": 25,
+				"caps": 37
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Rasmus Kristensen",
+				"age": 25,
+				"caps": 10
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Mikkel Damsgaard",
+				"age": 22,
+				"caps": 18
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Christian Nørgaard",
+				"age": 28,
+				"caps": 17
+			},
+			{
+				"no": 16,
+				"pos": "GK",
+				"name": "Oliver Christensen",
+				"age": 23,
+				"caps": 1
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "Jens Stryger Larsen",
+				"age": 31,
+				"caps": 49
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Daniel Wass",
+				"age": 33,
+				"caps": 44
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Jonas Wind",
+				"age": 23,
+				"caps": 15
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Yussuf Poulsen",
+				"age": 28,
+				"caps": 68
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Andreas Cornelius",
+				"age": 29,
+				"caps": 41
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Frederik Rønnow",
+				"age": 30,
+				"caps": 8
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Pierre-Emile Højbjerg",
+				"age": 27,
+				"caps": 60
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Robert Skov",
+				"age": 26,
+				"caps": 11
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Jesper Lindstrøm",
+				"age": 22,
+				"caps": 6
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "Alexander Bah",
+				"age": 24,
+				"caps": 4
+			}
+		]
+	},
+	"EC": {
+		"coach": "Gustavo Alfaro",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Hernán Galíndez",
+				"age": 35,
+				"caps": 12
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Félix Torres",
+				"age": 25,
+				"caps": 17
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Piero Hincapié",
+				"age": 20,
+				"caps": 21
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Robert Arboleda",
+				"age": 31,
+				"caps": 33
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "José Cifuentes",
+				"age": 23,
+				"caps": 11
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Willian Pacho",
+				"age": 21,
+				"caps": 0
+			},
+			{
+				"no": 7,
+				"pos": "DF",
+				"name": "Pervis Estupiñán",
+				"age": 24,
+				"caps": 28
+			},
+			{
+				"no": 8,
+				"pos": "DF",
+				"name": "Carlos Gruezo",
+				"age": 27,
+				"caps": 46
+			},
+			{
+				"no": 9,
+				"pos": "MF",
+				"name": "Ayrton Preciado",
+				"age": 28,
+				"caps": 27
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Romario Ibarra",
+				"age": 28,
+				"caps": 25
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Michael Estrada",
+				"age": 26,
+				"caps": 36
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Moisés Ramírez",
+				"age": 22,
+				"caps": 2
+			},
+			{
+				"no": 13,
+				"pos": "FW",
+				"name": "Enner Valencia",
+				"age": 33,
+				"caps": 74
+			},
+			{
+				"no": 14,
+				"pos": "DF",
+				"name": "Xavier Arreaga",
+				"age": 28,
+				"caps": 18
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Ángel Mena",
+				"age": 34,
+				"caps": 46
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Jeremy Sarmiento",
+				"age": 20,
+				"caps": 9
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "Ángelo Preciado",
+				"age": 24,
+				"caps": 24
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Diego Palacios",
+				"age": 23,
+				"caps": 12
+			},
+			{
+				"no": 19,
+				"pos": "MF",
+				"name": "Gonzalo Plata",
+				"age": 22,
+				"caps": 30
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Sebas Méndez",
+				"age": 25,
+				"caps": 32
+			},
+			{
+				"no": 21,
+				"pos": "MF",
+				"name": "Alan Franco",
+				"age": 24,
+				"caps": 25
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Alexander Domínguez",
+				"age": 35,
+				"caps": 68
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Moisés Caicedo",
+				"age": 21,
+				"caps": 25
+			},
+			{
+				"no": 24,
+				"pos": "FW",
+				"name": "Djorkaeff Reasco",
+				"age": 23,
+				"caps": 4
+			},
+			{
+				"no": 25,
+				"pos": "DF",
+				"name": "Jackson Porozo",
+				"age": 22,
+				"caps": 5
+			},
+			{
+				"no": 26,
+				"pos": "FW",
+				"name": "Kevin Rodríguez",
+				"age": 22,
+				"caps": 1
+			}
+		]
+	},
+	"ES": {
+		"coach": "Luis Enrique",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Robert Sánchez",
+				"age": 25,
+				"caps": 2
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "César Azpilicueta",
+				"age": 33,
+				"caps": 42
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Eric García",
+				"age": 21,
+				"caps": 19
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Pau Torres",
+				"age": 25,
+				"caps": 22
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Sergio Busquets",
+				"age": 34,
+				"caps": 139
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Marcos Llorente",
+				"age": 27,
+				"caps": 17
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Álvaro Morata",
+				"age": 30,
+				"caps": 57
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Koke",
+				"age": 30,
+				"caps": 68
+			},
+			{
+				"no": 9,
+				"pos": "MF",
+				"name": "Gavi",
+				"age": 18,
+				"caps": 13
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Marco Asensio",
+				"age": 26,
+				"caps": 31
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Ferran Torres",
+				"age": 22,
+				"caps": 31
+			},
+			{
+				"no": 12,
+				"pos": "FW",
+				"name": "Nico Williams",
+				"age": 20,
+				"caps": 3
+			},
+			{
+				"no": 13,
+				"pos": "GK",
+				"name": "David Raya",
+				"age": 27,
+				"caps": 2
+			},
+			{
+				"no": 14,
+				"pos": "DF",
+				"name": "Alejandro Balde",
+				"age": 19,
+				"caps": 0
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Hugo Guillamón",
+				"age": 22,
+				"caps": 3
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Rodri",
+				"age": 26,
+				"caps": 35
+			},
+			{
+				"no": 17,
+				"pos": "FW",
+				"name": "Yéremy Pino",
+				"age": 20,
+				"caps": 7
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Jordi Alba",
+				"age": 33,
+				"caps": 87
+			},
+			{
+				"no": 19,
+				"pos": "MF",
+				"name": "Carlos Soler",
+				"age": 25,
+				"caps": 12
+			},
+			{
+				"no": 20,
+				"pos": "DF",
+				"name": "Dani Carvajal",
+				"age": 30,
+				"caps": 31
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Dani Olmo",
+				"age": 24,
+				"caps": 25
+			},
+			{
+				"no": 22,
+				"pos": "FW",
+				"name": "Pablo Sarabia",
+				"age": 30,
+				"caps": 25
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Unai Simón",
+				"age": 25,
+				"caps": 27
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Aymeric Laporte",
+				"age": 28,
+				"caps": 16
+			},
+			{
+				"no": 25,
+				"pos": "FW",
+				"name": "Ansu Fati",
+				"age": 20,
+				"caps": 5
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Pedri",
+				"age": 19,
+				"caps": 14
+			}
+		]
+	},
+	"FR": {
+		"coach": "Didier Deschamps",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Hugo Lloris",
+				"age": 35,
+				"caps": 139
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Benjamin Pavard",
+				"age": 26,
+				"caps": 46
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Axel Disasi",
+				"age": 24,
+				"caps": 0
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Raphaël Varane",
+				"age": 29,
+				"caps": 87
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Jules Koundé",
+				"age": 24,
+				"caps": 12
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Mattéo Guendouzi",
+				"age": 23,
+				"caps": 6
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Antoine Griezmann",
+				"age": 31,
+				"caps": 110
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Aurélien Tchouaméni",
+				"age": 22,
+				"caps": 14
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Olivier Giroud",
+				"age": 36,
+				"caps": 114
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Kylian Mbappé",
+				"age": 23,
+				"caps": 59
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Ousmane Dembélé",
+				"age": 25,
+				"caps": 28
+			},
+			{
+				"no": 12,
+				"pos": "FW",
+				"name": "Randal Kolo Muani",
+				"age": 23,
+				"caps": 2
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Youssouf Fofana",
+				"age": 23,
+				"caps": 2
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Adrien Rabiot",
+				"age": 27,
+				"caps": 29
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Jordan Veretout",
+				"age": 29,
+				"caps": 5
+			},
+			{
+				"no": 16,
+				"pos": "GK",
+				"name": "Steve Mandanda",
+				"age": 37,
+				"caps": 34
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "William Saliba",
+				"age": 21,
+				"caps": 7
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Dayot Upamecano",
+				"age": 24,
+				"caps": 7
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Karim Benzema",
+				"age": 34,
+				"caps": 97
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Kingsley Coman",
+				"age": 26,
+				"caps": 40
+			},
+			{
+				"no": 21,
+				"pos": "DF",
+				"name": "Lucas Hernandez",
+				"age": 26,
+				"caps": 32
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "Théo Hernandez",
+				"age": 25,
+				"caps": 7
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Alphonse Areola",
+				"age": 29,
+				"caps": 5
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Ibrahima Konaté",
+				"age": 23,
+				"caps": 2
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Eduardo Camavinga",
+				"age": 20,
+				"caps": 4
+			},
+			{
+				"no": 26,
+				"pos": "FW",
+				"name": "Marcus Thuram",
+				"age": 25,
+				"caps": 4
+			}
+		]
+	},
+	"GB-ENG": {
+		"coach": "Gareth Southgate",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Jordan Pickford",
+				"age": 28,
+				"caps": 45
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Kyle Walker",
+				"age": 32,
+				"caps": 70
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Luke Shaw",
+				"age": 27,
+				"caps": 23
+			},
+			{
+				"no": 4,
+				"pos": "MF",
+				"name": "Declan Rice",
+				"age": 23,
+				"caps": 34
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "John Stones",
+				"age": 28,
+				"caps": 59
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Harry Maguire",
+				"age": 29,
+				"caps": 48
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Jack Grealish",
+				"age": 27,
+				"caps": 24
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Jordan Henderson",
+				"age": 32,
+				"caps": 70
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Harry Kane",
+				"age": 29,
+				"caps": 75
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Raheem Sterling",
+				"age": 27,
+				"caps": 79
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Marcus Rashford",
+				"age": 25,
+				"caps": 46
+			},
+			{
+				"no": 12,
+				"pos": "DF",
+				"name": "Kieran Trippier",
+				"age": 32,
+				"caps": 37
+			},
+			{
+				"no": 13,
+				"pos": "GK",
+				"name": "Nick Pope",
+				"age": 30,
+				"caps": 10
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Kalvin Phillips",
+				"age": 26,
+				"caps": 23
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Eric Dier",
+				"age": 28,
+				"caps": 47
+			},
+			{
+				"no": 16,
+				"pos": "DF",
+				"name": "Conor Coady",
+				"age": 29,
+				"caps": 10
+			},
+			{
+				"no": 17,
+				"pos": "FW",
+				"name": "Bukayo Saka",
+				"age": 21,
+				"caps": 20
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Trent Alexander-Arnold",
+				"age": 24,
+				"caps": 17
+			},
+			{
+				"no": 19,
+				"pos": "MF",
+				"name": "Mason Mount",
+				"age": 23,
+				"caps": 32
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Phil Foden",
+				"age": 22,
+				"caps": 18
+			},
+			{
+				"no": 21,
+				"pos": "DF",
+				"name": "Ben White",
+				"age": 25,
+				"caps": 4
+			},
+			{
+				"no": 22,
+				"pos": "MF",
+				"name": "Jude Bellingham",
+				"age": 19,
+				"caps": 17
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Aaron Ramsdale",
+				"age": 24,
+				"caps": 3
+			},
+			{
+				"no": 24,
+				"pos": "FW",
+				"name": "Callum Wilson",
+				"age": 30,
+				"caps": 4
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "James Maddison",
+				"age": 25,
+				"caps": 1
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Conor Gallagher",
+				"age": 22,
+				"caps": 4
+			}
+		]
+	},
+	"GB-WLS": {
+		"coach": "Rob Page",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Wayne Hennessey",
+				"age": 35,
+				"caps": 106
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Chris Gunter",
+				"age": 33,
+				"caps": 109
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Neco Williams",
+				"age": 21,
+				"caps": 23
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Ben Davies",
+				"age": 29,
+				"caps": 74
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Chris Mepham",
+				"age": 25,
+				"caps": 33
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Joe Rodon",
+				"age": 25,
+				"caps": 30
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Joe Allen",
+				"age": 32,
+				"caps": 72
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Harry Wilson",
+				"age": 25,
+				"caps": 39
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Brennan Johnson",
+				"age": 21,
+				"caps": 15
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Aaron Ramsey",
+				"age": 31,
+				"caps": 75
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Gareth Bale",
+				"age": 33,
+				"caps": 108
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Danny Ward",
+				"age": 29,
+				"caps": 26
+			},
+			{
+				"no": 13,
+				"pos": "FW",
+				"name": "Kieffer Moore",
+				"age": 30,
+				"caps": 28
+			},
+			{
+				"no": 14,
+				"pos": "DF",
+				"name": "Connor Roberts",
+				"age": 27,
+				"caps": 41
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Ethan Ampadu",
+				"age": 22,
+				"caps": 37
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Joe Morrell",
+				"age": 25,
+				"caps": 30
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "Tom Lockyer",
+				"age": 27,
+				"caps": 14
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Jonny Williams",
+				"age": 29,
+				"caps": 33
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Mark Harris",
+				"age": 23,
+				"caps": 5
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Daniel James",
+				"age": 25,
+				"caps": 38
+			},
+			{
+				"no": 21,
+				"pos": "GK",
+				"name": "Adam Davies",
+				"age": 30,
+				"caps": 4
+			},
+			{
+				"no": 22,
+				"pos": "MF",
+				"name": "Sorba Thomas",
+				"age": 23,
+				"caps": 6
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Dylan Levitt",
+				"age": 22,
+				"caps": 13
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Ben Cabango",
+				"age": 22,
+				"caps": 5
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Rubin Colwill",
+				"age": 20,
+				"caps": 7
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Matthew Smith",
+				"age": 22,
+				"caps": 19
+			}
+		]
+	},
+	"GH": {
+		"coach": "Otto Addo",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Lawrence Ati-Zigi",
+				"age": 25,
+				"caps": 11
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Tariq Lamptey",
+				"age": 22,
+				"caps": 2
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Denis Odoi",
+				"age": 34,
+				"caps": 4
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Mohammed Salisu",
+				"age": 23,
+				"caps": 3
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Thomas Partey",
+				"age": 29,
+				"caps": 40
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Elisha Owusu",
+				"age": 25,
+				"caps": 3
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Abdul Fatawu Issahaku",
+				"age": 18,
+				"caps": 13
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Daniel-Kofi Kyereh",
+				"age": 26,
+				"caps": 15
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Jordan Ayew",
+				"age": 31,
+				"caps": 84
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "André Ayew",
+				"age": 32,
+				"caps": 110
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Osman Bukari",
+				"age": 23,
+				"caps": 7
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Ibrahim Danlad",
+				"age": 19,
+				"caps": 4
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Daniel Afriyie",
+				"age": 21,
+				"caps": 7
+			},
+			{
+				"no": 14,
+				"pos": "DF",
+				"name": "Gideon Mensah",
+				"age": 24,
+				"caps": 12
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Joseph Aidoo",
+				"age": 27,
+				"caps": 11
+			},
+			{
+				"no": 16,
+				"pos": "GK",
+				"name": "Abdul Manaf Nurudeen",
+				"age": 23,
+				"caps": 2
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "Baba Rahman",
+				"age": 28,
+				"caps": 48
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Daniel Amartey",
+				"age": 27,
+				"caps": 46
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Iñaki Williams",
+				"age": 28,
+				"caps": 3
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Mohammed Kudus",
+				"age": 22,
+				"caps": 18
+			},
+			{
+				"no": 21,
+				"pos": "MF",
+				"name": "Salis Abdul Samed",
+				"age": 22,
+				"caps": 1
+			},
+			{
+				"no": 22,
+				"pos": "MF",
+				"name": "Kamaldeen Sulemana",
+				"age": 20,
+				"caps": 13
+			},
+			{
+				"no": 23,
+				"pos": "DF",
+				"name": "Alexander Djiku",
+				"age": 28,
+				"caps": 18
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Kamal Sowah",
+				"age": 22,
+				"caps": 1
+			},
+			{
+				"no": 25,
+				"pos": "FW",
+				"name": "Antoine Semenyo",
+				"age": 22,
+				"caps": 4
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "Alidu Seidu",
+				"age": 22,
+				"caps": 4
+			}
+		]
+	},
+	"HR": {
+		"coach": "Zlatko Dalić",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Dominik Livaković",
+				"age": 27,
+				"caps": 34
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Josip Stanišić",
+				"age": 22,
+				"caps": 7
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Borna Barišić",
+				"age": 30,
+				"caps": 28
+			},
+			{
+				"no": 4,
+				"pos": "FW",
+				"name": "Ivan Perišić",
+				"age": 33,
+				"caps": 116
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Martin Erlić",
+				"age": 24,
+				"caps": 4
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Dejan Lovren",
+				"age": 33,
+				"caps": 72
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Lovro Majer",
+				"age": 24,
+				"caps": 11
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Mateo Kovačić",
+				"age": 28,
+				"caps": 84
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Andrej Kramarić",
+				"age": 31,
+				"caps": 74
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Luka Modrić",
+				"age": 37,
+				"caps": 155
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Marcelo Brozović",
+				"age": 30,
+				"caps": 77
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Ivo Grbić",
+				"age": 26,
+				"caps": 2
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Nikola Vlašić",
+				"age": 25,
+				"caps": 42
+			},
+			{
+				"no": 14,
+				"pos": "FW",
+				"name": "Marko Livaja",
+				"age": 29,
+				"caps": 14
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Mario Pašalić",
+				"age": 27,
+				"caps": 43
+			},
+			{
+				"no": 16,
+				"pos": "FW",
+				"name": "Bruno Petković",
+				"age": 28,
+				"caps": 23
+			},
+			{
+				"no": 17,
+				"pos": "FW",
+				"name": "Ante Budimir",
+				"age": 31,
+				"caps": 15
+			},
+			{
+				"no": 18,
+				"pos": "FW",
+				"name": "Mislav Oršić",
+				"age": 29,
+				"caps": 21
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Borna Sosa",
+				"age": 24,
+				"caps": 8
+			},
+			{
+				"no": 20,
+				"pos": "DF",
+				"name": "Joško Gvardiol",
+				"age": 20,
+				"caps": 12
+			},
+			{
+				"no": 21,
+				"pos": "DF",
+				"name": "Domagoj Vida",
+				"age": 33,
+				"caps": 100
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "Josip Juranović",
+				"age": 27,
+				"caps": 21
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Ivica Ivušić",
+				"age": 27,
+				"caps": 5
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Josip Šutalo",
+				"age": 22,
+				"caps": 3
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Luka Sučić",
+				"age": 20,
+				"caps": 4
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Kristijan Jakić",
+				"age": 25,
+				"caps": 4
+			}
+		]
+	},
+	"IR": {
+		"coach": "Carlos Queiroz",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Alireza Beiranvand",
+				"age": 30,
+				"caps": 52
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Sadegh Moharrami",
+				"age": 26,
+				"caps": 21
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Ehsan Hajsafi",
+				"age": 32,
+				"caps": 121
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Shojae Khalilzadeh",
+				"age": 33,
+				"caps": 25
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Milad Mohammadi",
+				"age": 29,
+				"caps": 45
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Saeid Ezatolahi",
+				"age": 26,
+				"caps": 47
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Alireza Jahanbakhsh",
+				"age": 29,
+				"caps": 64
+			},
+			{
+				"no": 8,
+				"pos": "DF",
+				"name": "Morteza Pouraliganji",
+				"age": 30,
+				"caps": 46
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Mehdi Taremi",
+				"age": 30,
+				"caps": 60
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Karim Ansarifard",
+				"age": 32,
+				"caps": 94
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Vahid Amiri",
+				"age": 34,
+				"caps": 68
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Payam Niazmand",
+				"age": 27,
+				"caps": 1
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Hossein Kanaanizadegan",
+				"age": 28,
+				"caps": 35
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Saman Ghoddos",
+				"age": 29,
+				"caps": 33
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Rouzbeh Cheshmi",
+				"age": 29,
+				"caps": 19
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Mehdi Torabi",
+				"age": 28,
+				"caps": 36
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Ali Gholizadeh",
+				"age": 26,
+				"caps": 26
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Ali Karimi",
+				"age": 28,
+				"caps": 13
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Majid Hosseini",
+				"age": 26,
+				"caps": 18
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Sardar Azmoun",
+				"age": 27,
+				"caps": 65
+			},
+			{
+				"no": 21,
+				"pos": "MF",
+				"name": "Ahmad Nourollahi",
+				"age": 29,
+				"caps": 25
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Amir Abedzadeh",
+				"age": 29,
+				"caps": 11
+			},
+			{
+				"no": 23,
+				"pos": "DF",
+				"name": "Ramin Rezaeian",
+				"age": 32,
+				"caps": 46
+			},
+			{
+				"no": 24,
+				"pos": "GK",
+				"name": "Hossein Hosseini",
+				"age": 30,
+				"caps": 6
+			},
+			{
+				"no": 25,
+				"pos": "DF",
+				"name": "Abolfazl Jalali",
+				"age": 24,
+				"caps": 3
+			}
+		]
+	},
+	"JP": {
+		"coach": "Hajime Moriyasu",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Eiji Kawashima",
+				"age": 39,
+				"caps": 95
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Miki Yamane",
+				"age": 28,
+				"caps": 15
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Shōgo Taniguchi",
+				"age": 31,
+				"caps": 14
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Kō Itakura",
+				"age": 25,
+				"caps": 13
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Yūto Nagatomo",
+				"age": 36,
+				"caps": 138
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Wataru Endo",
+				"age": 29,
+				"caps": 43
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Gaku Shibasaki",
+				"age": 30,
+				"caps": 60
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Ritsu Dōan",
+				"age": 24,
+				"caps": 29
+			},
+			{
+				"no": 9,
+				"pos": "MF",
+				"name": "Kaoru Mitoma",
+				"age": 25,
+				"caps": 9
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Takumi Minamino",
+				"age": 27,
+				"caps": 44
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Takefusa Kubo",
+				"age": 21,
+				"caps": 20
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Shūichi Gonda",
+				"age": 33,
+				"caps": 34
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Hidemasa Morita",
+				"age": 27,
+				"caps": 17
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Junya Itō",
+				"age": 29,
+				"caps": 38
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Daichi Kamada",
+				"age": 26,
+				"caps": 22
+			},
+			{
+				"no": 16,
+				"pos": "DF",
+				"name": "Takehiro Tomiyasu",
+				"age": 24,
+				"caps": 29
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Ao Tanaka",
+				"age": 24,
+				"caps": 15
+			},
+			{
+				"no": 18,
+				"pos": "FW",
+				"name": "Takuma Asano",
+				"age": 28,
+				"caps": 37
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Hiroki Sakai",
+				"age": 32,
+				"caps": 72
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Shūto Machino",
+				"age": 23,
+				"caps": 4
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Ayase Ueda",
+				"age": 24,
+				"caps": 11
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "Maya Yoshida",
+				"age": 34,
+				"caps": 122
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Daniel Schmidt",
+				"age": 30,
+				"caps": 11
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Yūki Sōma",
+				"age": 25,
+				"caps": 8
+			},
+			{
+				"no": 25,
+				"pos": "FW",
+				"name": "Daizen Maeda",
+				"age": 25,
+				"caps": 8
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "Hiroki Itō",
+				"age": 23,
+				"caps": 6
+			}
+		]
+	},
+	"KR": {
+		"coach": "Paulo Bento",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Kim Seung-gyu",
+				"age": 32,
+				"caps": 67
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Yoon Jong-gyu",
+				"age": 24,
+				"caps": 4
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Kim Jin-su",
+				"age": 30,
+				"caps": 61
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Kim Min-jae",
+				"age": 26,
+				"caps": 44
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Jung Woo-young",
+				"age": 32,
+				"caps": 66
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Hwang In-beom",
+				"age": 26,
+				"caps": 37
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Son Heung-min",
+				"age": 30,
+				"caps": 104
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Paik Seung-ho",
+				"age": 25,
+				"caps": 14
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Cho Gue-sung",
+				"age": 24,
+				"caps": 16
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Lee Jae-sung",
+				"age": 30,
+				"caps": 64
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Hwang Hee-chan",
+				"age": 26,
+				"caps": 49
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Song Bum-keun",
+				"age": 25,
+				"caps": 1
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Son Jun-ho",
+				"age": 30,
+				"caps": 15
+			},
+			{
+				"no": 14,
+				"pos": "DF",
+				"name": "Hong Chul",
+				"age": 32,
+				"caps": 46
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Kim Moon-hwan",
+				"age": 27,
+				"caps": 22
+			},
+			{
+				"no": 16,
+				"pos": "FW",
+				"name": "Hwang Ui-jo",
+				"age": 30,
+				"caps": 49
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Na Sang-ho",
+				"age": 26,
+				"caps": 24
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Lee Kang-in",
+				"age": 21,
+				"caps": 6
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Kim Young-gwon",
+				"age": 32,
+				"caps": 96
+			},
+			{
+				"no": 20,
+				"pos": "DF",
+				"name": "Kwon Kyung-won",
+				"age": 30,
+				"caps": 28
+			},
+			{
+				"no": 21,
+				"pos": "GK",
+				"name": "Jo Hyeon-woo",
+				"age": 31,
+				"caps": 22
+			},
+			{
+				"no": 22,
+				"pos": "MF",
+				"name": "Kwon Chang-hoon",
+				"age": 28,
+				"caps": 42
+			},
+			{
+				"no": 23,
+				"pos": "DF",
+				"name": "Kim Tae-hwan",
+				"age": 33,
+				"caps": 19
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Cho Yu-min",
+				"age": 26,
+				"caps": 4
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Jeong Woo-yeong",
+				"age": 23,
+				"caps": 9
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Song Min-kyu",
+				"age": 23,
+				"caps": 13
+			}
+		]
+	},
+	"MA": {
+		"coach": "Walid Regragui",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Yassine Bounou",
+				"age": 31,
+				"caps": 46
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Achraf Hakimi",
+				"age": 24,
+				"caps": 54
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Noussair Mazraoui",
+				"age": 25,
+				"caps": 15
+			},
+			{
+				"no": 4,
+				"pos": "MF",
+				"name": "Sofyan Amrabat",
+				"age": 26,
+				"caps": 39
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Nayef Aguerd",
+				"age": 26,
+				"caps": 22
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Romain Saïss",
+				"age": 32,
+				"caps": 66
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Hakim Ziyech",
+				"age": 29,
+				"caps": 43
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Azzedine Ounahi",
+				"age": 22,
+				"caps": 10
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Abderrazak Hamdallah",
+				"age": 31,
+				"caps": 18
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Anass Zaroury",
+				"age": 22,
+				"caps": 1
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Abdelhamid Sabiri",
+				"age": 25,
+				"caps": 2
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Munir Mohamedi",
+				"age": 33,
+				"caps": 43
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Ilias Chair",
+				"age": 25,
+				"caps": 11
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Zakaria Aboukhlal",
+				"age": 22,
+				"caps": 12
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Selim Amallah",
+				"age": 26,
+				"caps": 24
+			},
+			{
+				"no": 16,
+				"pos": "FW",
+				"name": "Abde Ezzalzouli",
+				"age": 20,
+				"caps": 2
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Sofiane Boufal",
+				"age": 29,
+				"caps": 32
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Jawad El Yamiq",
+				"age": 30,
+				"caps": 12
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Youssef En-Nesyri",
+				"age": 25,
+				"caps": 50
+			},
+			{
+				"no": 20,
+				"pos": "DF",
+				"name": "Achraf Dari",
+				"age": 23,
+				"caps": 4
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Walid Cheddira",
+				"age": 24,
+				"caps": 2
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Ahmed Reda Tagnaouti",
+				"age": 26,
+				"caps": 3
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Bilal El Khannous",
+				"age": 18,
+				"caps": 0
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Badr Benoun",
+				"age": 29,
+				"caps": 3
+			},
+			{
+				"no": 25,
+				"pos": "DF",
+				"name": "Yahia Attiyat Allah",
+				"age": 27,
+				"caps": 2
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Yahya Jabrane",
+				"age": 31,
+				"caps": 5
+			}
+		]
+	},
+	"MX": {
+		"coach": "Gerardo Martino",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Alfredo Talavera",
+				"age": 40,
+				"caps": 40
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Néstor Araujo",
+				"age": 31,
+				"caps": 63
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "César Montes",
+				"age": 25,
+				"caps": 30
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Edson Álvarez",
+				"age": 25,
+				"caps": 58
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Johan Vásquez",
+				"age": 24,
+				"caps": 7
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Gerardo Arteaga",
+				"age": 24,
+				"caps": 17
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Luis Romo",
+				"age": 27,
+				"caps": 27
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Carlos Rodríguez",
+				"age": 25,
+				"caps": 36
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Raúl Jiménez",
+				"age": 31,
+				"caps": 95
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Alexis Vega",
+				"age": 24,
+				"caps": 22
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Rogelio Funes Mori",
+				"age": 31,
+				"caps": 16
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Rodolfo Cota",
+				"age": 35,
+				"caps": 8
+			},
+			{
+				"no": 13,
+				"pos": "GK",
+				"name": "Guillermo Ochoa",
+				"age": 37,
+				"caps": 131
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Érick Gutiérrez",
+				"age": 27,
+				"caps": 34
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Héctor Moreno",
+				"age": 34,
+				"caps": 128
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Héctor Herrera",
+				"age": 32,
+				"caps": 102
+			},
+			{
+				"no": 17,
+				"pos": "FW",
+				"name": "Orbelín Pineda",
+				"age": 26,
+				"caps": 50
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Andrés Guardado",
+				"age": 36,
+				"caps": 178
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Jorge Sánchez",
+				"age": 24,
+				"caps": 26
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Henry Martín",
+				"age": 30,
+				"caps": 27
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Uriel Antuna",
+				"age": 25,
+				"caps": 36
+			},
+			{
+				"no": 22,
+				"pos": "FW",
+				"name": "Hirving Lozano",
+				"age": 27,
+				"caps": 60
+			},
+			{
+				"no": 23,
+				"pos": "DF",
+				"name": "Jesús Gallardo",
+				"age": 28,
+				"caps": 78
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Luis Chávez",
+				"age": 26,
+				"caps": 9
+			},
+			{
+				"no": 25,
+				"pos": "FW",
+				"name": "Roberto Alvarado",
+				"age": 24,
+				"caps": 31
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "Kevin Álvarez",
+				"age": 23,
+				"caps": 8
+			}
+		]
+	},
+	"NL": {
+		"coach": "Louis van Gaal",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Remko Pasveer",
+				"age": 39,
+				"caps": 2
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Jurriën Timber",
+				"age": 21,
+				"caps": 10
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Matthijs de Ligt",
+				"age": 23,
+				"caps": 38
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Virgil van Dijk",
+				"age": 31,
+				"caps": 49
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Nathan Aké",
+				"age": 27,
+				"caps": 29
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Stefan de Vrij",
+				"age": 30,
+				"caps": 59
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Steven Bergwijn",
+				"age": 25,
+				"caps": 24
+			},
+			{
+				"no": 8,
+				"pos": "FW",
+				"name": "Cody Gakpo",
+				"age": 23,
+				"caps": 9
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Luuk de Jong",
+				"age": 32,
+				"caps": 38
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Memphis Depay",
+				"age": 28,
+				"caps": 81
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Steven Berghuis",
+				"age": 30,
+				"caps": 39
+			},
+			{
+				"no": 12,
+				"pos": "FW",
+				"name": "Noa Lang",
+				"age": 23,
+				"caps": 5
+			},
+			{
+				"no": 13,
+				"pos": "GK",
+				"name": "Justin Bijlow",
+				"age": 24,
+				"caps": 6
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Davy Klaassen",
+				"age": 29,
+				"caps": 35
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Marten de Roon",
+				"age": 31,
+				"caps": 30
+			},
+			{
+				"no": 16,
+				"pos": "DF",
+				"name": "Tyrell Malacia",
+				"age": 23,
+				"caps": 6
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "Daley Blind",
+				"age": 32,
+				"caps": 94
+			},
+			{
+				"no": 18,
+				"pos": "FW",
+				"name": "Vincent Janssen",
+				"age": 28,
+				"caps": 20
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Wout Weghorst",
+				"age": 30,
+				"caps": 15
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Teun Koopmeiners",
+				"age": 24,
+				"caps": 10
+			},
+			{
+				"no": 21,
+				"pos": "MF",
+				"name": "Frenkie de Jong",
+				"age": 25,
+				"caps": 45
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "Denzel Dumfries",
+				"age": 26,
+				"caps": 37
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Andries Noppert",
+				"age": 28,
+				"caps": 0
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Kenneth Taylor",
+				"age": 20,
+				"caps": 2
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Xavi Simons",
+				"age": 19,
+				"caps": 0
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "Jeremie Frimpong",
+				"age": 21,
+				"caps": 0
+			}
+		]
+	},
+	"PL": {
+		"coach": "Czesław Michniewicz",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Wojciech Szczęsny",
+				"age": 32,
+				"caps": 66
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Matty Cash",
+				"age": 25,
+				"caps": 7
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Artur Jędrzejczyk",
+				"age": 35,
+				"caps": 40
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Mateusz Wieteska",
+				"age": 25,
+				"caps": 2
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Jan Bednarek",
+				"age": 26,
+				"caps": 45
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Krystian Bielik",
+				"age": 24,
+				"caps": 5
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Arkadiusz Milik",
+				"age": 28,
+				"caps": 64
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Damian Szymański",
+				"age": 27,
+				"caps": 9
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Robert Lewandowski",
+				"age": 34,
+				"caps": 134
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Grzegorz Krychowiak",
+				"age": 32,
+				"caps": 94
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Kamil Grosicki",
+				"age": 34,
+				"caps": 87
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Łukasz Skorupski",
+				"age": 31,
+				"caps": 8
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Jakub Kamiński",
+				"age": 20,
+				"caps": 4
+			},
+			{
+				"no": 14,
+				"pos": "DF",
+				"name": "Jakub Kiwior",
+				"age": 22,
+				"caps": 5
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Kamil Glik",
+				"age": 34,
+				"caps": 99
+			},
+			{
+				"no": 16,
+				"pos": "FW",
+				"name": "Karol Świderski",
+				"age": 25,
+				"caps": 18
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Szymon Żurkowski",
+				"age": 25,
+				"caps": 7
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Bartosz Bereszyński",
+				"age": 30,
+				"caps": 46
+			},
+			{
+				"no": 19,
+				"pos": "MF",
+				"name": "Sebastian Szymański",
+				"age": 23,
+				"caps": 18
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Piotr Zieliński",
+				"age": 28,
+				"caps": 74
+			},
+			{
+				"no": 21,
+				"pos": "MF",
+				"name": "Nicola Zalewski",
+				"age": 20,
+				"caps": 7
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Kamil Grabara",
+				"age": 23,
+				"caps": 1
+			},
+			{
+				"no": 23,
+				"pos": "FW",
+				"name": "Krzysztof Piątek",
+				"age": 27,
+				"caps": 25
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Przemysław Frankowski",
+				"age": 27,
+				"caps": 26
+			},
+			{
+				"no": 25,
+				"pos": "DF",
+				"name": "Robert Gumny",
+				"age": 24,
+				"caps": 5
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Michał Skóraś",
+				"age": 22,
+				"caps": 1
+			}
+		]
+	},
+	"PT": {
+		"coach": "Fernando Santos",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Rui Patrício",
+				"age": 34,
+				"caps": 105
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Diogo Dalot",
+				"age": 23,
+				"caps": 7
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Pepe",
+				"age": 39,
+				"caps": 129
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Rúben Dias",
+				"age": 25,
+				"caps": 40
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Raphaël Guerreiro",
+				"age": 28,
+				"caps": 57
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "João Palhinha",
+				"age": 27,
+				"caps": 15
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Cristiano Ronaldo",
+				"age": 37,
+				"caps": 191
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Bruno Fernandes",
+				"age": 28,
+				"caps": 49
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "André Silva",
+				"age": 27,
+				"caps": 52
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Bernardo Silva",
+				"age": 28,
+				"caps": 73
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "João Félix",
+				"age": 23,
+				"caps": 24
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "José Sá",
+				"age": 29,
+				"caps": 0
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Danilo Pereira",
+				"age": 31,
+				"caps": 63
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "William Carvalho",
+				"age": 30,
+				"caps": 76
+			},
+			{
+				"no": 15,
+				"pos": "FW",
+				"name": "Rafael Leão",
+				"age": 23,
+				"caps": 11
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Vitinha",
+				"age": 22,
+				"caps": 5
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "João Mário",
+				"age": 29,
+				"caps": 53
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Rúben Neves",
+				"age": 25,
+				"caps": 32
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Nuno Mendes",
+				"age": 20,
+				"caps": 17
+			},
+			{
+				"no": 20,
+				"pos": "DF",
+				"name": "João Cancelo",
+				"age": 28,
+				"caps": 37
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Ricardo Horta",
+				"age": 28,
+				"caps": 6
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Diogo Costa",
+				"age": 23,
+				"caps": 7
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Matheus Nunes",
+				"age": 24,
+				"caps": 9
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "António Silva",
+				"age": 19,
+				"caps": 1
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Otávio",
+				"age": 27,
+				"caps": 8
+			},
+			{
+				"no": 26,
+				"pos": "FW",
+				"name": "Gonçalo Ramos",
+				"age": 21,
+				"caps": 1
+			}
+		]
+	},
+	"QA": {
+		"coach": "Félix Sánchez",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Saad Al-Sheeb",
+				"age": 32,
+				"caps": 76
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Pedro Miguel",
+				"age": 32,
+				"caps": 80
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Abdelkarim Hassan",
+				"age": 29,
+				"caps": 130
+			},
+			{
+				"no": 4,
+				"pos": "MF",
+				"name": "Mohammed Waad",
+				"age": 23,
+				"caps": 21
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Tarek Salman",
+				"age": 24,
+				"caps": 58
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Abdulaziz Hatem",
+				"age": 32,
+				"caps": 107
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Ahmed Alaaeldin",
+				"age": 29,
+				"caps": 47
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Ali Assadalla",
+				"age": 29,
+				"caps": 59
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Mohammed Muntari",
+				"age": 28,
+				"caps": 48
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Hassan Al-Haydos",
+				"age": 31,
+				"caps": 169
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Akram Afif",
+				"age": 26,
+				"caps": 89
+			},
+			{
+				"no": 12,
+				"pos": "MF",
+				"name": "Karim Boudiaf",
+				"age": 32,
+				"caps": 115
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Musab Kheder",
+				"age": 29,
+				"caps": 30
+			},
+			{
+				"no": 14,
+				"pos": "DF",
+				"name": "Homam Ahmed",
+				"age": 23,
+				"caps": 29
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Bassam Al-Rawi",
+				"age": 24,
+				"caps": 58
+			},
+			{
+				"no": 16,
+				"pos": "DF",
+				"name": "Boualem Khoukhi",
+				"age": 32,
+				"caps": 105
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "Ismaeel Mohammad",
+				"age": 32,
+				"caps": 70
+			},
+			{
+				"no": 18,
+				"pos": "FW",
+				"name": "Khalid Muneer",
+				"age": 24,
+				"caps": 2
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Almoez Ali",
+				"age": 26,
+				"caps": 85
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Salem Al-Hajri",
+				"age": 26,
+				"caps": 22
+			},
+			{
+				"no": 21,
+				"pos": "GK",
+				"name": "Yousef Hassan",
+				"age": 26,
+				"caps": 7
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Meshaal Barsham",
+				"age": 24,
+				"caps": 20
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Assim Madibo",
+				"age": 26,
+				"caps": 43
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Naif Al-Hadhrami",
+				"age": 21,
+				"caps": 1
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Jassem Gaber",
+				"age": 20,
+				"caps": 0
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Mostafa Meshaal",
+				"age": 21,
+				"caps": 1
+			}
+		]
+	},
+	"RS": {
+		"coach": "Dragan Stojković",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Marko Dmitrović",
+				"age": 30,
+				"caps": 19
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Strahinja Pavlović",
+				"age": 21,
+				"caps": 22
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Strahinja Eraković",
+				"age": 21,
+				"caps": 2
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Nikola Milenković",
+				"age": 25,
+				"caps": 39
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Miloš Veljković",
+				"age": 27,
+				"caps": 21
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Nemanja Maksimović",
+				"age": 27,
+				"caps": 40
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Nemanja Radonjić",
+				"age": 26,
+				"caps": 36
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Nemanja Gudelj",
+				"age": 31,
+				"caps": 49
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Aleksandar Mitrović",
+				"age": 28,
+				"caps": 76
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Dušan Tadić",
+				"age": 34,
+				"caps": 91
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Luka Jović",
+				"age": 24,
+				"caps": 29
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Predrag Rajković",
+				"age": 27,
+				"caps": 28
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Stefan Mitrović",
+				"age": 32,
+				"caps": 35
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Andrija Živković",
+				"age": 26,
+				"caps": 29
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Srđan Babić",
+				"age": 26,
+				"caps": 2
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Saša Lukić",
+				"age": 26,
+				"caps": 32
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Filip Kostić",
+				"age": 30,
+				"caps": 50
+			},
+			{
+				"no": 18,
+				"pos": "FW",
+				"name": "Dušan Vlahović",
+				"age": 22,
+				"caps": 17
+			},
+			{
+				"no": 19,
+				"pos": "MF",
+				"name": "Uroš Račić",
+				"age": 24,
+				"caps": 9
+			},
+			{
+				"no": 20,
+				"pos": "MF",
+				"name": "Sergej Milinković-Savić",
+				"age": 27,
+				"caps": 36
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Filip Đuričić",
+				"age": 30,
+				"caps": 37
+			},
+			{
+				"no": 22,
+				"pos": "MF",
+				"name": "Darko Lazović",
+				"age": 32,
+				"caps": 26
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Vanja Milinković-Savić",
+				"age": 25,
+				"caps": 7
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Ivan Ilić",
+				"age": 21,
+				"caps": 6
+			},
+			{
+				"no": 25,
+				"pos": "DF",
+				"name": "Filip Mladenović",
+				"age": 31,
+				"caps": 20
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Marko Grujić",
+				"age": 26,
+				"caps": 18
+			}
+		]
+	},
+	"SA": {
+		"coach": "Hervé Renard",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Mohammed Al-Rubaie",
+				"age": 25,
+				"caps": 7
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Sultan Al-Ghannam",
+				"age": 28,
+				"caps": 24
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Abdullah Madu",
+				"age": 29,
+				"caps": 15
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Abdulelah Al-Amri",
+				"age": 25,
+				"caps": 20
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Ali Al-Bulaihi",
+				"age": 32,
+				"caps": 37
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Mohammed Al-Breik",
+				"age": 30,
+				"caps": 40
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Salman Al-Faraj",
+				"age": 33,
+				"caps": 70
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Abdulellah Al-Malki",
+				"age": 28,
+				"caps": 27
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Firas Al-Buraikan",
+				"age": 22,
+				"caps": 26
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Salem Al-Dawsari",
+				"age": 31,
+				"caps": 71
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Saleh Al-Shehri",
+				"age": 29,
+				"caps": 20
+			},
+			{
+				"no": 12,
+				"pos": "DF",
+				"name": "Saud Abdulhamid",
+				"age": 23,
+				"caps": 23
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Yasser Al-Shahrani",
+				"age": 30,
+				"caps": 72
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Abdullah Otayf",
+				"age": 30,
+				"caps": 45
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Ali Al-Hassan",
+				"age": 25,
+				"caps": 13
+			},
+			{
+				"no": 16,
+				"pos": "MF",
+				"name": "Sami Al-Najei",
+				"age": 25,
+				"caps": 17
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "Hassan Al-Tambakti",
+				"age": 23,
+				"caps": 19
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Nawaf Al-Abed",
+				"age": 32,
+				"caps": 55
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Hattan Bahebri",
+				"age": 30,
+				"caps": 41
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Abdulrahman Al-Aboud",
+				"age": 27,
+				"caps": 3
+			},
+			{
+				"no": 21,
+				"pos": "GK",
+				"name": "Mohammed Al-Owais",
+				"age": 31,
+				"caps": 42
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Nawaf Al-Aqidi",
+				"age": 22,
+				"caps": 0
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Mohamed Kanno",
+				"age": 28,
+				"caps": 38
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Nasser Al-Dawsari",
+				"age": 23,
+				"caps": 10
+			},
+			{
+				"no": 25,
+				"pos": "FW",
+				"name": "Haitham Asiri",
+				"age": 21,
+				"caps": 8
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Riyadh Sharahili",
+				"age": 29,
+				"caps": 5
+			}
+		]
+	},
+	"SN": {
+		"coach": "Aliou Cissé",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Seny Dieng",
+				"age": 27,
+				"caps": 4
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Formose Mendy",
+				"age": 21,
+				"caps": 2
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Kalidou Koulibaly",
+				"age": 31,
+				"caps": 64
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Pape Abou Cissé",
+				"age": 27,
+				"caps": 13
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Idrissa Gueye",
+				"age": 33,
+				"caps": 96
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Nampalys Mendy",
+				"age": 30,
+				"caps": 19
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Nicolas Jackson",
+				"age": 21,
+				"caps": 0
+			},
+			{
+				"no": 8,
+				"pos": "DF",
+				"name": "Cheikhou Kouyaté",
+				"age": 32,
+				"caps": 83
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Boulaye Dia",
+				"age": 26,
+				"caps": 19
+			},
+			{
+				"no": 10,
+				"pos": "DF",
+				"name": "Moussa N'Diaye",
+				"age": 20,
+				"caps": 0
+			},
+			{
+				"no": 11,
+				"pos": "MF",
+				"name": "Pathé Ciss",
+				"age": 28,
+				"caps": 1
+			},
+			{
+				"no": 12,
+				"pos": "DF",
+				"name": "Fodé Ballo-Touré",
+				"age": 25,
+				"caps": 14
+			},
+			{
+				"no": 13,
+				"pos": "FW",
+				"name": "Iliman Ndiaye",
+				"age": 22,
+				"caps": 2
+			},
+			{
+				"no": 14,
+				"pos": "DF",
+				"name": "Ismail Jakobs",
+				"age": 23,
+				"caps": 2
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Krépin Diatta",
+				"age": 23,
+				"caps": 26
+			},
+			{
+				"no": 16,
+				"pos": "GK",
+				"name": "Édouard Mendy",
+				"age": 30,
+				"caps": 25
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Pape Matar Sarr",
+				"age": 20,
+				"caps": 10
+			},
+			{
+				"no": 18,
+				"pos": "FW",
+				"name": "Ismaïla Sarr",
+				"age": 24,
+				"caps": 48
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Famara Diédhiou",
+				"age": 29,
+				"caps": 25
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Bamba Dieng",
+				"age": 22,
+				"caps": 13
+			},
+			{
+				"no": 21,
+				"pos": "DF",
+				"name": "Youssouf Sabaly",
+				"age": 29,
+				"caps": 24
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "Abdou Diallo",
+				"age": 26,
+				"caps": 18
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Alfred Gomis",
+				"age": 29,
+				"caps": 13
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Moustapha Name",
+				"age": 27,
+				"caps": 6
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Mamadou Loum",
+				"age": 25,
+				"caps": 3
+			},
+			{
+				"no": 26,
+				"pos": "MF",
+				"name": "Pape Gueye",
+				"age": 23,
+				"caps": 12
+			}
+		]
+	},
+	"TN": {
+		"coach": "Jalel Kadri",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Aymen Mathlouthi",
+				"age": 38,
+				"caps": 73
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Bilel Ifa",
+				"age": 32,
+				"caps": 37
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Montassar Talbi",
+				"age": 24,
+				"caps": 23
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Yassine Meriah",
+				"age": 29,
+				"caps": 61
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Nader Ghandri",
+				"age": 27,
+				"caps": 8
+			},
+			{
+				"no": 6,
+				"pos": "DF",
+				"name": "Dylan Bronn",
+				"age": 27,
+				"caps": 36
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Youssef Msakni",
+				"age": 32,
+				"caps": 88
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Hannibal Mejbri",
+				"age": 19,
+				"caps": 19
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Issam Jebali",
+				"age": 30,
+				"caps": 10
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Wahbi Khazri",
+				"age": 31,
+				"caps": 72
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Taha Yassine Khenissi",
+				"age": 30,
+				"caps": 48
+			},
+			{
+				"no": 12,
+				"pos": "DF",
+				"name": "Ali Maâloul",
+				"age": 32,
+				"caps": 83
+			},
+			{
+				"no": 13,
+				"pos": "MF",
+				"name": "Ferjani Sassi",
+				"age": 30,
+				"caps": 78
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Aïssa Laïdouni",
+				"age": 25,
+				"caps": 25
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Mohamed Ali Ben Romdhane",
+				"age": 23,
+				"caps": 23
+			},
+			{
+				"no": 16,
+				"pos": "GK",
+				"name": "Aymen Dahmen",
+				"age": 25,
+				"caps": 5
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Ellyes Skhiri",
+				"age": 27,
+				"caps": 49
+			},
+			{
+				"no": 18,
+				"pos": "MF",
+				"name": "Ghailene Chaalali",
+				"age": 28,
+				"caps": 31
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Seifeddine Jaziri",
+				"age": 29,
+				"caps": 29
+			},
+			{
+				"no": 20,
+				"pos": "DF",
+				"name": "Mohamed Dräger",
+				"age": 26,
+				"caps": 34
+			},
+			{
+				"no": 21,
+				"pos": "DF",
+				"name": "Wajdi Kechrida",
+				"age": 27,
+				"caps": 19
+			},
+			{
+				"no": 22,
+				"pos": "GK",
+				"name": "Bechir Ben Saïd",
+				"age": 29,
+				"caps": 10
+			},
+			{
+				"no": 23,
+				"pos": "FW",
+				"name": "Naïm Sliti",
+				"age": 30,
+				"caps": 69
+			},
+			{
+				"no": 24,
+				"pos": "DF",
+				"name": "Ali Abdi",
+				"age": 28,
+				"caps": 10
+			},
+			{
+				"no": 25,
+				"pos": "FW",
+				"name": "Anis Ben Slimane",
+				"age": 21,
+				"caps": 25
+			},
+			{
+				"no": 26,
+				"pos": "GK",
+				"name": "Mouez Hassen",
+				"age": 27,
+				"caps": 20
+			}
+		]
+	},
+	"US": {
+		"coach": "Gregg Berhalter",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Matt Turner",
+				"age": 28,
+				"caps": 20
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "Sergiño Dest",
+				"age": 22,
+				"caps": 19
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Walker Zimmerman",
+				"age": 29,
+				"caps": 33
+			},
+			{
+				"no": 4,
+				"pos": "MF",
+				"name": "Tyler Adams",
+				"age": 23,
+				"caps": 32
+			},
+			{
+				"no": 5,
+				"pos": "DF",
+				"name": "Antonee Robinson",
+				"age": 25,
+				"caps": 29
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Yunus Musah",
+				"age": 19,
+				"caps": 19
+			},
+			{
+				"no": 7,
+				"pos": "FW",
+				"name": "Giovanni Reyna",
+				"age": 20,
+				"caps": 14
+			},
+			{
+				"no": 8,
+				"pos": "MF",
+				"name": "Weston McKennie",
+				"age": 24,
+				"caps": 37
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Jesús Ferreira",
+				"age": 21,
+				"caps": 15
+			},
+			{
+				"no": 10,
+				"pos": "FW",
+				"name": "Christian Pulisic",
+				"age": 24,
+				"caps": 52
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Brenden Aaronson",
+				"age": 22,
+				"caps": 24
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Ethan Horvath",
+				"age": 27,
+				"caps": 8
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Tim Ream",
+				"age": 35,
+				"caps": 46
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Luca de la Torre",
+				"age": 24,
+				"caps": 12
+			},
+			{
+				"no": 15,
+				"pos": "DF",
+				"name": "Aaron Long",
+				"age": 30,
+				"caps": 29
+			},
+			{
+				"no": 16,
+				"pos": "FW",
+				"name": "Jordan Morris",
+				"age": 28,
+				"caps": 49
+			},
+			{
+				"no": 17,
+				"pos": "MF",
+				"name": "Cristian Roldan",
+				"age": 27,
+				"caps": 32
+			},
+			{
+				"no": 18,
+				"pos": "DF",
+				"name": "Shaq Moore",
+				"age": 26,
+				"caps": 15
+			},
+			{
+				"no": 19,
+				"pos": "FW",
+				"name": "Haji Wright",
+				"age": 24,
+				"caps": 3
+			},
+			{
+				"no": 20,
+				"pos": "DF",
+				"name": "Cameron Carter-Vickers",
+				"age": 24,
+				"caps": 11
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Timothy Weah",
+				"age": 22,
+				"caps": 25
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "DeAndre Yedlin",
+				"age": 29,
+				"caps": 75
+			},
+			{
+				"no": 23,
+				"pos": "MF",
+				"name": "Kellyn Acosta",
+				"age": 27,
+				"caps": 53
+			},
+			{
+				"no": 24,
+				"pos": "FW",
+				"name": "Josh Sargent",
+				"age": 22,
+				"caps": 20
+			},
+			{
+				"no": 25,
+				"pos": "GK",
+				"name": "Sean Johnson",
+				"age": 33,
+				"caps": 10
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "Joe Scally",
+				"age": 19,
+				"caps": 3
+			}
+		]
+	},
+	"UY": {
+		"coach": "Diego Alonso",
+		"players": [
+			{
+				"no": 1,
+				"pos": "GK",
+				"name": "Fernando Muslera",
+				"age": 36,
+				"caps": 133
+			},
+			{
+				"no": 2,
+				"pos": "DF",
+				"name": "José Giménez",
+				"age": 27,
+				"caps": 78
+			},
+			{
+				"no": 3,
+				"pos": "DF",
+				"name": "Diego Godín",
+				"age": 36,
+				"caps": 159
+			},
+			{
+				"no": 4,
+				"pos": "DF",
+				"name": "Ronald Araújo",
+				"age": 23,
+				"caps": 12
+			},
+			{
+				"no": 5,
+				"pos": "MF",
+				"name": "Matías Vecino",
+				"age": 31,
+				"caps": 62
+			},
+			{
+				"no": 6,
+				"pos": "MF",
+				"name": "Rodrigo Bentancur",
+				"age": 25,
+				"caps": 51
+			},
+			{
+				"no": 7,
+				"pos": "MF",
+				"name": "Nicolás de la Cruz",
+				"age": 25,
+				"caps": 17
+			},
+			{
+				"no": 8,
+				"pos": "FW",
+				"name": "Facundo Pellistri",
+				"age": 20,
+				"caps": 7
+			},
+			{
+				"no": 9,
+				"pos": "FW",
+				"name": "Luis Suárez",
+				"age": 35,
+				"caps": 134
+			},
+			{
+				"no": 10,
+				"pos": "MF",
+				"name": "Giorgian de Arrascaeta",
+				"age": 28,
+				"caps": 40
+			},
+			{
+				"no": 11,
+				"pos": "FW",
+				"name": "Darwin Núñez",
+				"age": 23,
+				"caps": 13
+			},
+			{
+				"no": 12,
+				"pos": "GK",
+				"name": "Sebastián Sosa",
+				"age": 36,
+				"caps": 1
+			},
+			{
+				"no": 13,
+				"pos": "DF",
+				"name": "Guillermo Varela",
+				"age": 29,
+				"caps": 9
+			},
+			{
+				"no": 14,
+				"pos": "MF",
+				"name": "Lucas Torreira",
+				"age": 26,
+				"caps": 40
+			},
+			{
+				"no": 15,
+				"pos": "MF",
+				"name": "Federico Valverde",
+				"age": 24,
+				"caps": 44
+			},
+			{
+				"no": 16,
+				"pos": "DF",
+				"name": "Mathías Olivera",
+				"age": 25,
+				"caps": 8
+			},
+			{
+				"no": 17,
+				"pos": "DF",
+				"name": "Matías Viña",
+				"age": 25,
+				"caps": 26
+			},
+			{
+				"no": 18,
+				"pos": "FW",
+				"name": "Maxi Gómez",
+				"age": 26,
+				"caps": 27
+			},
+			{
+				"no": 19,
+				"pos": "DF",
+				"name": "Sebastián Coates",
+				"age": 32,
+				"caps": 47
+			},
+			{
+				"no": 20,
+				"pos": "FW",
+				"name": "Facundo Torres",
+				"age": 22,
+				"caps": 10
+			},
+			{
+				"no": 21,
+				"pos": "FW",
+				"name": "Edinson Cavani",
+				"age": 35,
+				"caps": 133
+			},
+			{
+				"no": 22,
+				"pos": "DF",
+				"name": "Martín Cáceres",
+				"age": 35,
+				"caps": 115
+			},
+			{
+				"no": 23,
+				"pos": "GK",
+				"name": "Sergio Rochet",
+				"age": 29,
+				"caps": 8
+			},
+			{
+				"no": 24,
+				"pos": "MF",
+				"name": "Agustín Canobbio",
+				"age": 24,
+				"caps": 3
+			},
+			{
+				"no": 25,
+				"pos": "MF",
+				"name": "Manuel Ugarte",
+				"age": 21,
+				"caps": 6
+			},
+			{
+				"no": 26,
+				"pos": "DF",
+				"name": "José Luis Rodríguez",
+				"age": 25,
+				"caps": 0
+			}
+		]
+	}
+}

@@ -20,6 +20,7 @@ FIFA 212 member nations, group stage and knockout tournament simulation web app.
 - Player ability ratings (OVR, pace, shooting, passing, dribbling, defending, physical)
 - Player photo zoom on click
 - Real player data for 140 countries via API-Football (fallback: generated players marked with `*`)
+- 2002–2022 presets use each tournament's actual squads and head coaches (see below)
 - Formation selector for group stage teams (8 formations with attack/defense modifiers)
 - Team strength modifier (-2 to +2) and team swap between groups
 - Win/lose/draw color indicators (green/red/slate)
@@ -32,13 +33,25 @@ FIFA 212 member nations, group stage and knockout tournament simulation web app.
 
 ## Match Simulation (Card Tournament)
 
-Match results are determined by a Poisson distribution based on FIFA ranking:
+Match results are drawn from a Poisson distribution calibrated to real World Cup scores (about 2.6 goals and 25% draws per group match, 2002–2022):
 
-1. Ranking to strength: `max(0.8, 3.0 - (rank - 1) * 0.016) + modifier * 0.4`
-2. Formation modifier: `strength += atkMod - opponent.defMod`
-3. Starting XI modifier: average OVR difference from squad average (±0.2)
-4. Goals: random draw from Poisson distribution with strength as mean
-5. Knockout ties: penalty shootout with slight advantage to higher-ranked team
+1. Team power: `max(0.8, 3.0 - (rank - 1) * 0.016) + modifier * 0.4` + starting XI modifier (average OVR difference from squad average, ±0.2)
+2. Expected goals: `1.3 * exp(0.6 * (power - opponentPower) + 0.3 * (atkMod - opponent.defMod))`, clamped to 0.15–3.2. The stronger side gets more and the weaker side fewer, so both teams rarely score a lot in the same match.
+3. Goals: random draw from a Poisson distribution with that mean
+4. Unrealistic scores are redrawn: the losing side (or both sides in a draw) scores at most 3, a match has at most 8 goals, and when both teams score 3 or more only 3-3 and 4-3 are allowed (no 7-5, 5-3 or 4-4)
+5. Knockout ties: penalty shootout, won 35–65% of the time by the side with more expected goals
+
+Tests: `src/utils/tournament.test.ts`.
+
+## Historical Squads (2002–2022 presets)
+
+The 2002, 2006, 2010, 2014, 2018 and 2022 presets build each team from that tournament's final squad and head coach:
+
+- Source: English Wikipedia "{year} FIFA World Cup squads" pages (number, position, name, age at the opening match, caps)
+- The squad modal shows a "{year} World Cup squad" badge and the head coach (e.g. 2002 South Korea: Guus Hiddink)
+- Ratings are generated as for other teams, but players with more caps get the higher ratings within their position
+- Other presets and random tournaments keep the current squads
+- Data: `src/data/historicSquads/{year}.json`, regenerated with `bun scripts/fetchHistoricSquads.ts`; tests: `src/utils/playerLoader.test.ts`
 
 ## Group Draw (2002–2022 presets)
 
@@ -76,7 +89,7 @@ Rounds eliminate teams by ball-drop order rather than simulated matches:
 bun install
 bun run dev
 bun run build
-# draw logic tests
+# draw, score and squad tests
 bun test
 ```
 

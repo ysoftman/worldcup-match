@@ -122,22 +122,23 @@ function createGroupMatches(teams: Country[], groupName: string): GroupMatch[] {
 	return matches;
 }
 
-// 랭킹 기반 골 기대값 계산 (랭킹 높을수록 더 많은 골 기대)
-// modifier: -2 ~ +2 (각 레벨당 ±0.4 강도 변동)
-function rankToStrength(rank: number, modifier = 0): number {
+// 랭킹 기반 팀 전력 (랭킹 높을수록 강함)
+// modifier: -2 ~ +2 (각 레벨당 ±0.4 전력 변동)
+function rankToPower(rank: number, modifier = 0): number {
 	const base = Math.max(0.8, 3.0 - (rank - 1) * 0.016);
-	return Math.max(0.4, base + modifier * 0.4);
+	return base + modifier * 0.4;
 }
 
 // 선발 XI 평균 능력치 기반 미세 보정 (-0.2 ~ +0.2)
 function getXIModifier(
 	country: Country,
 	selectedXI?: Map<string, Set<number>>,
+	squadEdition: string | null = null,
 ): number {
 	const xiIds = selectedXI?.get(country.code);
-	if (!xiIds || xiIds.size !== 11) return 0;
+	if (xiIds?.size !== 11) return 0;
 
-	const squad = getSquad(country);
+	const squad = getSquad(country, squadEdition);
 	const xi = squad.filter((p) => xiIds.has(p.id));
 	if (xi.length === 0) return 0;
 
@@ -147,18 +148,90 @@ function getXIModifier(
 	return (xiAvg - squadAvg) / 50;
 }
 
-function weightedGoals(strength: number): number {
-	// 포아송 분포 근사: 평균=strength 기반 랜덤 골
+// 월드컵 팀당 평균 득점 (2002~2022 본선 경기당 약 2.6골)
+const AVG_TEAM_GOALS = 1.3;
+// 전력 차 1 당 골 기대값 배율 (e^0.6 ≈ 1.8배, 상대는 1/1.8배)
+const POWER_WEIGHT = 0.6;
+// 포메이션 공격/수비 보정 1 당 골 기대값 배율 (e^0.3 ≈ 1.35배)
+const FORMATION_WEIGHT = 0.3;
+const MIN_EXPECTED_GOALS = 0.15;
+const MAX_EXPECTED_GOALS = 3.2;
+// 진 팀(또는 무승부 양 팀)의 최대 득점, 한 경기 최대 합계 득점
+export const MAX_LOSER_GOALS = 3;
+export const MAX_TOTAL_GOALS = 8;
+// 양 팀 모두 3골 이상일 때 최대 합계 (4:3, 3:3 까지 — 5:3 등은 다시 뽑는다)
+export const MAX_BOTH_SCORING_TOTAL = 7;
+
+interface MatchContext {
+	modifiers?: Map<string, number>;
+	formations?: Map<string, string>;
+	selectedXI?: Map<string, Set<number>>;
+	squadEdition?: string | null;
+}
+
+// 양 팀 골 기대값: 평균 득점을 전력 차와 포메이션 상성으로 나눈다.
+// 두 팀이 함께 많이 넣는 경우가 없도록 합이 아니라 비율로 강약을 정한다.
+export function expectedGoals(
+	team1: Country,
+	team2: Country,
+	ctx: MatchContext = {},
+): [number, number] {
+	const p1 =
+		rankToPower(team1.rank, ctx.modifiers?.get(team1.code) ?? 0) +
+		getXIModifier(team1, ctx.selectedXI, ctx.squadEdition);
+	const p2 =
+		rankToPower(team2.rank, ctx.modifiers?.get(team2.code) ?? 0) +
+		getXIModifier(team2, ctx.selectedXI, ctx.squadEdition);
+	const f1 = getFormation(ctx.formations?.get(team1.code));
+	const f2 = getFormation(ctx.formations?.get(team2.code));
+	const diff = p1 - p2;
+	const clampGoals = (v: number) =>
+		Math.min(MAX_EXPECTED_GOALS, Math.max(MIN_EXPECTED_GOALS, v));
+	const l1 =
+		AVG_TEAM_GOALS *
+		Math.exp(POWER_WEIGHT * diff + FORMATION_WEIGHT * (f1.atkMod - f2.defMod));
+	const l2 =
+		AVG_TEAM_GOALS *
+		Math.exp(-POWER_WEIGHT * diff + FORMATION_WEIGHT * (f2.atkMod - f1.defMod));
+	return [clampGoals(l1), clampGoals(l2)];
+}
+
+// 포아송 분포에서 골 수 하나 뽑기 (평균 = lambda)
+function poissonGoals(lambda: number, rand: () => number): number {
 	let goals = 0;
-	let p = Math.exp(-strength);
+	let p = Math.exp(-lambda);
 	let cdf = p;
-	const u = Math.random();
-	while (u > cdf && goals < 8) {
+	const u = rand();
+	while (u > cdf && goals < MAX_TOTAL_GOALS) {
 		goals++;
-		p *= strength / goals;
+		p *= lambda / goals;
 		cdf += p;
 	}
 	return goals;
+}
+
+export function isRealisticScore(s1: number, s2: number): boolean {
+	const lo = Math.min(s1, s2);
+	const total = s1 + s2;
+	if (lo > MAX_LOSER_GOALS || total > MAX_TOTAL_GOALS) return false;
+	return lo < 3 || total <= MAX_BOTH_SCORING_TOTAL;
+}
+
+// 실제 축구에서 보기 힘든 점수(7:5 등)는 다시 뽑는다
+export function realisticScore(
+	l1: number,
+	l2: number,
+	rand: () => number = Math.random,
+): [number, number] {
+	for (let i = 0; i < 50; i++) {
+		const s1 = poissonGoals(l1, rand);
+		const s2 = poissonGoals(l2, rand);
+		if (isRealisticScore(s1, s2)) return [s1, s2];
+	}
+	// 거의 일어나지 않지만, 끝까지 안 나오면 기대값이 큰 쪽만 득점
+	return l1 >= l2
+		? [Math.min(3, Math.round(l1)), 0]
+		: [0, Math.min(3, Math.round(l2))];
 }
 
 // 단일 조별 매치 시뮬레이션 (무승부 허용, 랭킹+modifier+포메이션 반영)
@@ -167,23 +240,15 @@ export function simulateGroupMatch(
 	modifiers?: Map<string, number>,
 	formations?: Map<string, string>,
 	selectedXI?: Map<string, Set<number>>,
+	squadEdition: string | null = null,
 ): GroupMatch {
-	const m1 = modifiers?.get(match.team1.code) ?? 0;
-	const m2 = modifiers?.get(match.team2.code) ?? 0;
-	const f1 = getFormation(formations?.get(match.team1.code));
-	const f2 = getFormation(formations?.get(match.team2.code));
-	const xi1 = getXIModifier(match.team1, selectedXI);
-	const xi2 = getXIModifier(match.team2, selectedXI);
-	const s1 = Math.max(
-		0.4,
-		rankToStrength(match.team1.rank, m1) + f1.atkMod - f2.defMod + xi1,
-	);
-	const s2 = Math.max(
-		0.4,
-		rankToStrength(match.team2.rank, m2) + f2.atkMod - f1.defMod + xi2,
-	);
-	const score1 = weightedGoals(s1);
-	const score2 = weightedGoals(s2);
+	const [l1, l2] = expectedGoals(match.team1, match.team2, {
+		modifiers,
+		formations,
+		selectedXI,
+		squadEdition,
+	});
+	const [score1, score2] = realisticScore(l1, l2);
 	return { ...match, score1, score2, played: true };
 }
 
@@ -248,9 +313,12 @@ export function simulateGroup(
 	modifiers?: Map<string, number>,
 	formations?: Map<string, string>,
 	selectedXI?: Map<string, Set<number>>,
+	squadEdition: string | null = null,
 ): Group {
 	const matches = group.matches.map((m) =>
-		m.played ? m : simulateGroupMatch(m, modifiers, formations, selectedXI),
+		m.played
+			? m
+			: simulateGroupMatch(m, modifiers, formations, selectedXI, squadEdition),
 	);
 	const updated = { ...group, matches };
 	const standings = recalcStandings(updated);
@@ -358,29 +426,21 @@ export function simulateMatch(
 	modifiers?: Map<string, number>,
 	formations?: Map<string, string>,
 	selectedXI?: Map<string, Set<number>>,
+	squadEdition: string | null = null,
 ): Match {
-	const m1 = modifiers?.get(match.team1.code) ?? 0;
-	const m2 = modifiers?.get(match.team2.code) ?? 0;
-	const f1 = getFormation(formations?.get(match.team1.code));
-	const f2 = getFormation(formations?.get(match.team2.code));
-	const xi1 = getXIModifier(match.team1, selectedXI);
-	const xi2 = getXIModifier(match.team2, selectedXI);
-	const s1 = Math.max(
-		0.4,
-		rankToStrength(match.team1.rank, m1) + f1.atkMod - f2.defMod + xi1,
-	);
-	const s2 = Math.max(
-		0.4,
-		rankToStrength(match.team2.rank, m2) + f2.atkMod - f1.defMod + xi2,
-	);
-	let score1 = weightedGoals(s1);
-	let score2 = weightedGoals(s2);
+	const [l1, l2] = expectedGoals(match.team1, match.team2, {
+		modifiers,
+		formations,
+		selectedXI,
+		squadEdition,
+	});
+	let [score1, score2] = realisticScore(l1, l2);
 
-	// 동점이면 랭킹 높은 쪽이 약간 유리한 승부차기
+	// 동점이면 골 기대값이 큰 쪽이 약간 유리한 승부차기 (승률 35~65%)
 	let penalties = false;
 	if (score1 === score2) {
 		penalties = true;
-		const advantage = s1 / (s1 + s2);
+		const advantage = 0.5 + (0.15 * (l1 - l2)) / (l1 + l2);
 		if (Math.random() < advantage) {
 			score1 += 1;
 		} else {
@@ -403,9 +463,12 @@ export function simulateRound(
 	modifiers?: Map<string, number>,
 	formations?: Map<string, string>,
 	selectedXI?: Map<string, Set<number>>,
+	squadEdition: string | null = null,
 ): Match[] {
 	return matches.map((m) =>
-		m.played ? m : simulateMatch(m, modifiers, formations, selectedXI),
+		m.played
+			? m
+			: simulateMatch(m, modifiers, formations, selectedXI, squadEdition),
 	);
 }
 

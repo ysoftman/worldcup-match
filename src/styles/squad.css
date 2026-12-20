@@ -52,6 +52,33 @@
 	white-space: nowrap;
 }
 
+/* ---- Era roster (2002–2022 presets): edition badge + head coach ---- */
+.squad-era {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--sp-2) var(--sp-3);
+	padding: var(--sp-2) var(--sp-5);
+	border-bottom: 1px solid var(--border);
+	font-size: var(--fs-sm);
+}
+
+.squad-coach {
+	display: inline-flex;
+	align-items: baseline;
+	gap: var(--sp-2);
+	min-width: 0;
+}
+
+.squad-coach-label {
+	color: var(--text-muted);
+}
+
+.squad-coach-name {
+	font-weight: 700;
+	color: var(--text);
+}
+
 /* ---- Starting XI summary ---- */
 .squad-xi-info {
 	display: flex;

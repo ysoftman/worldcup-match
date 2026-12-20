@@ -19,6 +19,7 @@ import { TeamSelector } from "./components/TeamSelector";
 import { saveWinner, WinnerHistory } from "./components/WinnerHistory";
 import type { Country } from "./data/countries";
 import { type DrawEdition, getDrawEdition } from "./data/drawEditions";
+import { hasHistoricSquads } from "./data/historicSquads";
 import type { Preset } from "./data/presets";
 import { ALL_PRESETS } from "./data/presets";
 import {
@@ -157,6 +158,8 @@ function App() {
 	);
 
 	const roundOrder = tournamentSize === 32 ? ROUND_ORDER_32 : ROUND_ORDER_48;
+	// 2002~2022 프리셋이면 그 대회 실제 명단·감독으로 스쿼드를 꾸린다
+	const squadEdition = hasHistoricSquads(presetId) ? presetId : null;
 
 	const allKnockoutMatches = useMemo(
 		() => rounds.flatMap((r) => r.matches),
@@ -432,7 +435,13 @@ function App() {
 					if (g.name !== groupName) return g;
 					const newMatches = g.matches.map((m) =>
 						m.id === matchId && !m.played
-							? simulateGroupMatch(m, teamModifiers, teamFormations, selectedXI)
+							? simulateGroupMatch(
+									m,
+									teamModifiers,
+									teamFormations,
+									selectedXI,
+									squadEdition,
+								)
 							: m,
 					);
 					return { ...g, matches: newMatches };
@@ -458,17 +467,23 @@ function App() {
 			}, SCORE_ANIM_DELAY);
 			animTimers.current.set(matchId, timer);
 		},
-		[animatingMatchIds, teamModifiers, teamFormations, selectedXI],
+		[
+			animatingMatchIds,
+			teamModifiers,
+			teamFormations,
+			selectedXI,
+			squadEdition,
+		],
 	);
 
 	// 조별 리그 전체 진행
 	const playAllGroupMatches = useCallback(() => {
 		playClick();
 		const simulated = groups.map((g) =>
-			simulateGroup(g, teamModifiers, teamFormations, selectedXI),
+			simulateGroup(g, teamModifiers, teamFormations, selectedXI, squadEdition),
 		);
 		setGroups(simulated);
-	}, [groups, teamModifiers, teamFormations, selectedXI]);
+	}, [groups, teamModifiers, teamFormations, selectedXI, squadEdition]);
 
 	// 조별 리그 → 토너먼트 전환
 	const advanceToKnockout = useCallback(() => {
@@ -491,7 +506,13 @@ function App() {
 			const current = rounds[currentRoundIndex];
 			const newMatches = current.matches.map((m) =>
 				m.id === matchId && !m.played
-					? simulateMatch(m, teamModifiers, teamFormations, selectedXI)
+					? simulateMatch(
+							m,
+							teamModifiers,
+							teamFormations,
+							selectedXI,
+							squadEdition,
+						)
 					: m,
 			);
 			const updatedRounds = [...rounds];
@@ -539,6 +560,7 @@ function App() {
 			teamModifiers,
 			teamFormations,
 			selectedXI,
+			squadEdition,
 		],
 	);
 
@@ -552,6 +574,7 @@ function App() {
 			teamModifiers,
 			teamFormations,
 			selectedXI,
+			squadEdition,
 		);
 		const updatedRounds = [...rounds];
 		updatedRounds[currentRoundIndex] = {
@@ -592,6 +615,7 @@ function App() {
 		teamModifiers,
 		teamFormations,
 		selectedXI,
+		squadEdition,
 	]);
 
 	// 새 대회
@@ -893,6 +917,7 @@ function App() {
 					team={squadModal.team}
 					formationId={teamFormations.get(squadModal.team.code) ?? "4-4-2"}
 					selectedXI={selectedXI.get(squadModal.team.code) ?? new Set()}
+					squadEdition={squadEdition}
 					onChangeXI={changeXI}
 					onClose={() => setSquadModal(null)}
 					readOnly={squadModal.readOnly}

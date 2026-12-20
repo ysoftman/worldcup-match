@@ -1,4 +1,5 @@
 import type { Country } from "../data/countries";
+import { getHistoricTeam } from "../data/historicSquads";
 import { getNamePool } from "../data/playerNames";
 import playersMap from "../data/players";
 import type { Player, Position } from "../types";
@@ -9,6 +10,7 @@ import {
 	generateStats,
 	hashCode,
 	mulberry32,
+	type RawPlayer,
 	randInt,
 	teamBaseRating,
 } from "./playerRating";
@@ -89,29 +91,74 @@ function generateFallbackSquad(country: Country): Player[] {
 	return players;
 }
 
-export function getSquad(country: Country): Player[] {
-	if (squadCache.has(country.code)) {
-		return squadCache.get(country.code)!;
-	}
+const HISTORIC_POSITION: Record<string, string> = {
+	GK: "Goalkeeper",
+	DF: "Defender",
+	MF: "Midfielder",
+	FW: "Attacker",
+};
 
-	// API-Football(worldcup) → fallback 가상 선수 생성
+// 당시 월드컵 명단 → RawPlayer. A매치 출전이 많은 선수부터 놓아
+// attachRatings 가 포지션마다 앞 선수에게 높은 능력치를 주게 한다.
+function historicRawPlayers(edition: string, code: string): RawPlayer[] {
+	const team = getHistoricTeam(edition, code);
+	if (!team) return [];
+	return [...team.players]
+		.sort((a, b) => b.caps - a.caps || a.no - b.no)
+		.map((p) => ({
+			id: p.no,
+			name: p.name,
+			position: HISTORIC_POSITION[p.pos],
+			age: p.age,
+			number: p.no,
+		}));
+}
+
+/**
+ * 국가 스쿼드. edition 에 2002~2022 프리셋 id 를 주면 그 대회 실제 명단을,
+ * 없으면 현재 명단(API-Football)을, 그것도 없으면 가상 선수를 쓴다.
+ */
+export function getSquad(
+	country: Country,
+	edition: string | null = null,
+): Player[] {
+	const historic = edition ? historicRawPlayers(edition, country.code) : [];
+	const key = historic.length > 0 ? `${edition}:${country.code}` : country.code;
+	const cached = squadCache.get(key);
+	if (cached) return cached;
+
+	// 당시 명단 → API-Football(worldcup) → fallback 가상 선수 생성
 	const wcPlayers = playersMap[country.code];
 	let squad: Player[];
 
-	if (wcPlayers && wcPlayers.length > 0) {
+	if (historic.length > 0) {
+		squad = attachRatings(historic, country);
+	} else if (wcPlayers && wcPlayers.length > 0) {
 		squad = attachRatings(wcPlayers, country);
 	} else {
 		squad = generateFallbackSquad(country);
 	}
 
-	squadCache.set(country.code, squad);
+	squadCache.set(key, squad);
 	return squad;
 }
 
 // 실제 선수 데이터가 있는 국가인지 확인
-export function hasRealPlayers(countryCode: string): boolean {
+export function hasRealPlayers(
+	countryCode: string,
+	edition: string | null = null,
+): boolean {
+	if (getHistoricTeam(edition, countryCode)) return true;
 	const wc = playersMap[countryCode];
 	return !!wc && wc.length > 0;
+}
+
+/** 당시 감독 이름 (2002~2022 프리셋만, 없으면 undefined) */
+export function getCoach(
+	countryCode: string,
+	edition: string | null = null,
+): string | undefined {
+	return getHistoricTeam(edition, countryCode)?.coach;
 }
 
 // 포메이션에 맞는 최적 11명 자동 선택

@@ -4,7 +4,12 @@ import type { Country } from "../data/countries";
 import { useI18n } from "../i18nContext";
 import type { Position } from "../types";
 import { POSITION_LABELS } from "../types";
-import { autoSelectXI, getSquad, hasRealPlayers } from "../utils/playerLoader";
+import {
+	autoSelectXI,
+	getCoach,
+	getSquad,
+	hasRealPlayers,
+} from "../utils/playerLoader";
 
 interface SquadModalProps {
 	team: Country;
@@ -13,6 +18,8 @@ interface SquadModalProps {
 	onChangeXI: (teamCode: string, xi: Set<number>) => void;
 	onClose: () => void;
 	readOnly?: boolean;
+	/** 2002~2022 프리셋 id — 주면 그 대회 실제 명단과 감독을 보여 준다 */
+	squadEdition?: string | null;
 }
 
 const POSITION_ORDER: Position[] = ["GK", "DEF", "MID", "FWD"];
@@ -59,6 +66,7 @@ export function SquadModal({
 	onChangeXI,
 	onClose,
 	readOnly = false,
+	squadEdition = null,
 }: SquadModalProps) {
 	const { t, tName } = useI18n();
 	const modalRef = useRef<HTMLDivElement>(null);
@@ -74,8 +82,12 @@ export function SquadModal({
 	const [sortKey, setSortKey] = useState<SortKey | null>("overall");
 	const [sortDir, setSortDir] = useState<SortDir>("asc");
 
-	const squad = useMemo(() => getSquad(team), [team]);
-	const isReal = hasRealPlayers(team.code);
+	const squad = useMemo(
+		() => getSquad(team, squadEdition),
+		[team, squadEdition],
+	);
+	const isReal = hasRealPlayers(team.code, squadEdition);
+	const coach = getCoach(team.code, squadEdition);
 
 	// 선택된 XI가 없으면 자동 선택 후 저장
 	useEffect(() => {
@@ -227,6 +239,18 @@ export function SquadModal({
 						<X size={18} weight="bold" />
 					</button>
 				</div>
+
+				{coach && (
+					<div className="squad-era">
+						<span className="badge">
+							{t("squad.edition", { year: squadEdition ?? "" })}
+						</span>
+						<span className="squad-coach">
+							<span className="squad-coach-label">{t("squad.coach")}</span>
+							<span className="squad-coach-name">{coach}</span>
+						</span>
+					</div>
+				)}
 
 				<div className="squad-xi-info">
 					<span className="xi-count num">

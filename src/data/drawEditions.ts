@@ -10,8 +10,8 @@ export interface FixedSlot {
 
 /**
  * 조 추첨을 다시 할 수 있는 대회 (32팀, 8조).
- * 포트는 ranks 로 계산한다: 개최국 + 랭킹 상위로 1포트 8팀,
- * 나머지를 랭킹 순으로 8팀씩 2·3·4포트 (pot4Forced 는 항상 4포트).
+ * 1포트: 개최국 + 랭킹 상위 (seeds 가 있으면 그 팀들).
+ * 2·3·4포트: 2018년부터는 랭킹 순으로 8팀씩, 2014년까지는 대륙별 (confPots).
  */
 export interface DrawEdition {
 	/** presets.ts 의 프리셋 id */
@@ -22,8 +22,14 @@ export interface DrawEdition {
 	ranks: Record<string, number>;
 	/** 랭킹과 상관없이 1포트 */
 	hosts: string[];
-	/** 랭킹과 상관없이 4포트 (추첨 때 플레이오프가 끝나지 않았던 팀) */
+	/** 1포트를 랭킹만으로 정하지 않은 대회의 시드 (개최국 제외) */
+	seeds?: string[];
+	/** 랭킹·대륙과 상관없이 4포트 */
 	pot4Forced?: string[];
+	/** 2·3·4포트에 들어가는 대륙 (1포트를 뺀 나머지 팀을 대륙별로 나눈 대회) */
+	confPots?: [Confederation[], Confederation[], Confederation[]];
+	/** 8팀을 넘는 포트에서 넘치는 만큼 추첨으로 뽑아 다른 포트로 옮긴다 (0 = 1포트) */
+	overflow?: { from: number; to: number };
 	fixed: FixedSlot[];
 	/** 당시 소속이 지금과 다른 팀 */
 	confOverride?: Record<string, Confederation>;
@@ -32,7 +38,7 @@ export interface DrawEdition {
 // 랭킹 출처: 영어 위키백과 각 대회 seeding 문서 (2002·2006 은 해당 월 Rk 열),
 // 2022 플레이오프 승자 3팀은 2022 조별 문서의 March 2022 열.
 
-/** 2002 한일 — 2001년 11월 랭킹 */
+/** 2002 한일 — 랭킹은 2001년 11월, 2·3·4포트는 대륙별 */
 const EDITION_2002: DrawEdition = {
 	presetId: "2002",
 	rankingDate: "2001-11",
@@ -71,6 +77,11 @@ const EDITION_2002: DrawEdition = {
 		SN: 67,
 	},
 	hosts: ["KR", "JP"],
+	// 직전 우승국 + 최근 3개 대회 성적과 3년치 랭킹을 합친 점수 상위 5팀
+	seeds: ["FR", "BR", "AR", "IT", "DE", "ES"],
+	confPots: [["UEFA"], ["AFC", "CONMEBOL"], ["CAF", "CONCACAF"]],
+	// 유럽이 11팀이라 조마다 한 팀씩 넣고 남은 3팀은 3포트 자리에 들어갔다.
+	overflow: { from: 1, to: 2 },
 	fixed: [
 		{ code: "FR", group: 0, role: "holder" },
 		{ code: "KR", group: 3, role: "host" },
@@ -78,7 +89,7 @@ const EDITION_2002: DrawEdition = {
 	],
 };
 
-/** 2006 독일 — 2005년 11월 랭킹 */
+/** 2006 독일 — 랭킹은 2005년 11월, 2·3·4포트는 대륙별 */
 const EDITION_2006: DrawEdition = {
 	presetId: "2006",
 	rankingDate: "2005-11",
@@ -117,6 +128,12 @@ const EDITION_2006: DrawEdition = {
 		AO: 62,
 	},
 	hosts: ["DE"],
+	// 최근 2개 대회 성적과 3년치 랭킹을 합친 점수 상위 7팀
+	seeds: ["BR", "GB-ENG", "ES", "MX", "FR", "IT", "AR"],
+	confPots: [["CAF", "CONMEBOL", "OFC"], ["UEFA"], ["AFC", "CONCACAF"]],
+	// 유럽이 9팀이라 랭킹이 가장 낮은 세르비아 몬테네그로만 따로 뺐다.
+	// 실제로는 혼자 특별 포트였고, 7팀뿐이던 4포트 자리에 들어갔다.
+	pot4Forced: ["RS"],
 	fixed: [
 		{ code: "DE", group: 0, role: "host" },
 		{ code: "BR", group: 5, role: "holder" },
@@ -125,7 +142,7 @@ const EDITION_2006: DrawEdition = {
 	confOverride: { AU: "OFC" },
 };
 
-/** 2010 남아공 — 2009년 10월 랭킹 */
+/** 2010 남아공 — 1포트는 2009년 10월 랭킹, 2·3·4포트는 대륙별 */
 const EDITION_2010: DrawEdition = {
 	presetId: "2010",
 	rankingDate: "2009-10",
@@ -164,10 +181,11 @@ const EDITION_2010: DrawEdition = {
 		KP: 91,
 	},
 	hosts: ["ZA"],
+	confPots: [["AFC", "CONCACAF", "OFC"], ["CAF", "CONMEBOL"], ["UEFA"]],
 	fixed: [{ code: "ZA", group: 0, role: "host" }],
 };
 
-/** 2014 브라질 — 2013년 10월 랭킹 */
+/** 2014 브라질 — 1포트는 2013년 10월 랭킹, 2·3·4포트는 대륙별 */
 const EDITION_2014: DrawEdition = {
 	presetId: "2014",
 	rankingDate: "2013-10",
@@ -206,6 +224,9 @@ const EDITION_2014: DrawEdition = {
 		CM: 59,
 	},
 	hosts: ["BR"],
+	confPots: [["CAF", "CONMEBOL"], ["AFC", "CONCACAF"], ["UEFA"]],
+	// 유럽이 9팀이라 한 팀을 추첨으로 2포트에 옮겼다 (실제로는 이탈리아).
+	overflow: { from: 3, to: 1 },
 	fixed: [{ code: "BR", group: 0, role: "host" }],
 };
 

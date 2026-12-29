@@ -4,6 +4,7 @@ import { ALL_PRESETS } from "../data/presets";
 import {
 	buildPots,
 	type DrawTeam,
+	outOfConfTeams,
 	ruleViolation,
 	runDraw,
 	toPresetGroups,
@@ -23,8 +24,21 @@ function seeded(seed: number) {
 
 const codesOf = (teams: DrawTeam[]) => teams.map((t) => t.country.code).sort();
 
-// 실제 추첨 포트 (2018·2022 는 당시 랭킹 포트였으므로 계산 결과와 같아야 한다)
+// 실제 추첨 포트 (2006·2010 은 2·3·4포트가 대륙별, 2018·2022 는 모두 랭킹).
+// 추첨으로 포트를 옮긴 팀이 있는 2002·2014 는 아래 OVERFLOW_POTS 에서 확인한다.
 const ACTUAL_POTS: Record<string, string[][]> = {
+	"2006": [
+		["DE", "BR", "GB-ENG", "ES", "MX", "FR", "IT", "AR"],
+		["PY", "TN", "EC", "CI", "AU", "GH", "AO", "TG"],
+		["NL", "SE", "HR", "CZ", "PT", "PL", "CH", "UA"],
+		["US", "KR", "JP", "CR", "SA", "IR", "TT", "RS"],
+	],
+	"2010": [
+		["ZA", "BR", "ES", "NL", "IT", "DE", "AR", "GB-ENG"],
+		["AU", "JP", "KP", "KR", "HN", "MX", "US", "NZ"],
+		["DZ", "CM", "CI", "GH", "NG", "CL", "PY", "UY"],
+		["DK", "FR", "GR", "PT", "RS", "SK", "SI", "CH"],
+	],
 	"2018": [
 		["RU", "DE", "BR", "PT", "AR", "BE", "PL", "FR"],
 		["ES", "PE", "CH", "GB-ENG", "CO", "MX", "UY", "HR"],
@@ -57,9 +71,16 @@ describe("buildPots", () => {
 						!edition.hosts.includes(t.country.code) &&
 						!(edition.pot4Forced ?? []).includes(t.country.code),
 				);
-			for (let p = 0; p < 3; p++) {
+			// 대륙별 포트 대회는 1포트만, 시드를 따로 정한 대회는 아무 포트도 랭킹순이 아니다
+			const rankedPots = edition.seeds ? 0 : edition.confPots ? 1 : 3;
+			for (let p = 0; p < rankedPots; p++) {
 				const worst = Math.max(...normal(pots[p]).map((t) => t.rank));
-				const best = Math.min(...normal(pots[p + 1]).map((t) => t.rank));
+				const best = Math.min(
+					...pots
+						.slice(p + 1)
+						.flatMap(normal)
+						.map((t) => t.rank),
+				);
 				expect(worst).toBeLessThanOrEqual(best);
 			}
 		});
@@ -90,23 +111,84 @@ describe("buildPots", () => {
 		});
 	}
 
-	test("2002: 1포트에 포르투갈, 독일은 2포트", () => {
-		const edition = getDrawEdition("2002");
-		if (!edition) throw new Error("2002");
-		const pots = buildPots(edition);
-		expect(codesOf(pots[0])).toContain("PT");
-		expect(codesOf(pots[1])).toContain("DE");
-	});
-
-	test("2006: 체코·네덜란드 1포트, 호주는 오세아니아", () => {
+	test("2006: 호주는 오세아니아", () => {
 		const edition = getDrawEdition("2006");
 		if (!edition) throw new Error("2006");
-		const pots = buildPots(edition);
-		expect(codesOf(pots[0])).toEqual(
-			["AR", "BR", "CZ", "DE", "ES", "FR", "MX", "NL"].sort(),
-		);
-		const au = pots.flat().find((t) => t.country.code === "AU");
+		const au = buildPots(edition)
+			.flat()
+			.find((t) => t.country.code === "AU");
 		expect(au?.conf).toBe("OFC");
+	});
+
+	// 유럽 팀이 많아 넘치는 팀을 추첨으로 다른 포트에 옮긴 대회
+	const OVERFLOW_POTS: Record<
+		string,
+		{ pots: string[][]; from: number; to: number }
+	> = {
+		"2002": {
+			pots: [
+				["FR", "KR", "JP", "BR", "AR", "IT", "DE", "ES"],
+				[
+					...["BE", "HR", "DK", "GB-ENG", "PL", "PT"],
+					...["IE", "RU", "SI", "SE", "TR"],
+				],
+				["CN", "EC", "PY", "SA", "UY"],
+				["CM", "CR", "MX", "NG", "SN", "ZA", "TN", "US"],
+			],
+			from: 1,
+			to: 2,
+		},
+		"2014": {
+			pots: [
+				["BR", "ES", "DE", "AR", "CO", "BE", "UY", "CH"],
+				["DZ", "CM", "CI", "GH", "NG", "CL", "EC"],
+				["AU", "IR", "JP", "KR", "CR", "HN", "MX", "US"],
+				["BA", "HR", "GB-ENG", "FR", "GR", "IT", "NL", "PT", "RU"],
+			],
+			from: 3,
+			to: 1,
+		},
+	};
+	for (const [id, { pots: actual, from, to }] of Object.entries(
+		OVERFLOW_POTS,
+	)) {
+		test(`${id}: 실제 포트와 같고 넘치는 유럽 팀은 추첨으로 옮긴다`, () => {
+			const edition = getDrawEdition(id);
+			if (!edition) throw new Error(id);
+			const everMoved = new Set<string>();
+			for (let seed = 1; seed <= 200; seed++) {
+				const pots = buildPots(edition, seeded(seed));
+				const moved = codesOf(outOfConfTeams(edition, pots));
+				expect(moved.length).toBe(actual[from].length - 8);
+				for (const code of moved) {
+					expect(actual[from]).toContain(code);
+					everMoved.add(code);
+				}
+				pots.forEach((pot, i) => {
+					let expected = actual[i];
+					if (i === from) expected = expected.filter((c) => !moved.includes(c));
+					if (i === to) expected = [...expected, ...moved];
+					expect(codesOf(pot)).toEqual([...expected].sort());
+				});
+			}
+			// 랭킹이 아니라 추첨이므로 어느 팀이든 옮겨질 수 있다
+			expect([...everMoved].sort()).toEqual([...actual[from]].sort());
+		});
+	}
+
+	test("outOfConfTeams: 2006 은 세르비아, 랭킹 포트 대회는 없음", () => {
+		for (const [id, expected] of [
+			["2006", ["RS"]],
+			["2010", []],
+			["2018", []],
+			["2022", []],
+		] as const) {
+			const edition = getDrawEdition(id);
+			if (!edition) throw new Error(id);
+			expect(codesOf(outOfConfTeams(edition, buildPots(edition)))).toEqual([
+				...expected,
+			]);
+		}
 	});
 });
 

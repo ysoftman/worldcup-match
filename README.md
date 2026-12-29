@@ -57,7 +57,10 @@ The 2002, 2006, 2010, 2014, 2018 and 2022 presets build each team from that tour
 
 Picking a 2002–2022 preset redraws its groups from scratch instead of loading the historical groups:
 
-- Pots: the 32 teams that actually qualified, split into four pots of eight by the FIFA ranking used at that draw (Nov 2001, Nov 2005, Oct 2009, Oct 2013, Oct 2017, Mar 2022). Hosts are always in pot 1. In 2022 the three teams still in play-offs at the draw (Wales, Costa Rica, Australia) stay in pot 4, as they were.
+- Pots: the 32 teams that actually qualified, split into four pots of eight as in the real draw. Hosts are always in pot 1.
+  - 2018, 2022: all four pots by FIFA ranking (Oct 2017, Mar 2022). In 2022 the three teams still in play-offs at the draw (Wales, Costa Rica, Australia) stay in pot 4, as they were.
+  - 2010, 2014: pot 1 by FIFA ranking (Oct 2009, Oct 2013), pots 2–4 by confederation. In 2014 Europe had nine unseeded teams, so one of them, drawn at random, moves to pot 2 (Italy in the real draw).
+  - 2002, 2006: pot 1 is the real list of seeds (FIFA ranking combined with past World Cup results), pots 2–4 by confederation. In 2002 Europe had eleven unseeded teams, so three of them, drawn at random, take pot 3 places. In 2006 Serbia and Montenegro, the lowest-ranked European team, had a special pot of its own; here it takes the free place in pot 4.
 - Fixed slots: hosts (and 2002/2006 holders France and Brazil) are placed before the draw, as in the real draws.
 - Rules: no two teams from the same pot in a group; each group has one or two UEFA teams and at most one team from any other confederation (Australia counts as OFC in 2006).
 - Procedure: each drawn team goes to the first group, A to H, that keeps the rules and leaves the rest of the draw solvable (checked by backtracking), as FIFA did in 2018 and 2022. Skipped groups are shown with the reason.

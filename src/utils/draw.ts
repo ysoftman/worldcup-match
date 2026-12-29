@@ -64,10 +64,15 @@ const byRank = (a: DrawTeam, b: DrawTeam) =>
 	a.rank - b.rank || a.country.code.localeCompare(b.country.code);
 
 /**
- * 당시 랭킹으로 4포트를 나눈다.
- * 1포트: 개최국 + 랭킹 상위 / 2·3포트: 다음 순위 8팀씩 / 4포트: 나머지 + pot4Forced
+ * 실제 추첨과 같은 기준으로 4포트를 나눈다.
+ * 1포트: 개최국 + seeds (없으면 랭킹 상위)
+ * 2·3·4포트: confPots 대회는 대륙별, 아니면 랭킹 순으로 8팀씩. pot4Forced 는 4포트
+ * overflow 대회는 넘치는 팀을 rng 로 뽑아 옮기므로 부를 때마다 포트가 다를 수 있다.
  */
-export function buildPots(edition: DrawEdition): DrawTeam[][] {
+export function buildPots(
+	edition: DrawEdition,
+	rng: Rng = Math.random,
+): DrawTeam[][] {
 	const make = (code: string, pot: number): DrawTeam => {
 		const country = findCountry(code);
 		return {
@@ -84,19 +89,33 @@ export function buildPots(edition: DrawEdition): DrawTeam[][] {
 		.filter((c) => !hosts.has(c) && !forced4.has(c))
 		.map((c) => make(c, -1))
 		.sort(byRank);
-	const seedCount = POT_SIZE - hosts.size;
+	const seeds = new Set(
+		edition.seeds ??
+			others.slice(0, POT_SIZE - hosts.size).map((t) => t.country.code),
+	);
 	const pot1 = [
 		...edition.hosts.map((c) => make(c, 0)),
-		...others.slice(0, seedCount),
+		...others.filter((t) => seeds.has(t.country.code)),
 	];
-	const rest = others.slice(seedCount);
-	const pot2 = rest.slice(0, POT_SIZE);
-	const pot3 = rest.slice(POT_SIZE, POT_SIZE * 2);
-	const pot4 = [
-		...rest.slice(POT_SIZE * 2),
-		...[...forced4].map((c) => make(c, 3)),
-	];
-	const pots = [pot1, pot2, pot3, pot4].map((pot, i) =>
+	const rest = others.filter((t) => !seeds.has(t.country.code));
+	const lowerPots = edition.confPots
+		? edition.confPots.map((confs) =>
+				rest.filter((t) => confs.includes(t.conf)),
+			)
+		: [
+				rest.slice(0, POT_SIZE),
+				rest.slice(POT_SIZE, POT_SIZE * 2),
+				rest.slice(POT_SIZE * 2),
+			];
+	lowerPots[2].push(...[...forced4].map((c) => make(c, 3)));
+	const rawPots = [pot1, ...lowerPots];
+	if (edition.overflow) {
+		const { from, to } = edition.overflow;
+		const shuffled = shuffleWith(rawPots[from], rng);
+		rawPots[from] = shuffled.slice(0, POT_SIZE);
+		rawPots[to].push(...shuffled.slice(POT_SIZE));
+	}
+	const pots = rawPots.map((pot, i) =>
 		pot.map((t) => ({ ...t, pot: i })).sort(byRank),
 	);
 	for (const pot of pots) {
@@ -105,6 +124,18 @@ export function buildPots(edition: DrawEdition): DrawTeam[][] {
 		}
 	}
 	return pots;
+}
+
+/** 대륙별 포트 대회에서 자기 대륙이 아닌 포트에 들어간 팀 (유럽 8팀 초과분) */
+export function outOfConfTeams(
+	edition: DrawEdition,
+	pots: DrawTeam[][],
+): DrawTeam[] {
+	const { confPots } = edition;
+	if (!confPots) return [];
+	return pots
+		.slice(1)
+		.flatMap((pot, i) => pot.filter((t) => !confPots[i].includes(t.conf)));
 }
 
 /** 대륙 규칙: 유럽은 한 조 최대 2팀, 다른 대륙은 1팀 */
@@ -123,6 +154,32 @@ function hasUefa(group: (DrawTeam | null)[]): boolean {
 	return group.some((t) => t !== null && t.conf === "UEFA");
 }
 
+/**
+ * 포트마다 남은 팀을 지금 들어갈 수 있는 조에 하나씩 짝지을 수 있는지 (이분 매칭).
+ * 조에 팀이 늘면 규칙은 더 까다로워지기만 하므로, 여기서 안 되면 더 볼 필요가 없다.
+ */
+function canMatchPots(board: Board, queue: DrawTeam[], from: number): boolean {
+	const teams = queue.slice(from);
+	/** 자리(조 × 포트) → 그 자리를 잡은 팀 */
+	const owner = new Map<number, number>();
+	const assign = (i: number, seen: Set<number>): boolean => {
+		const team = teams[i];
+		for (let gi = 0; gi < GROUP_COUNT; gi++) {
+			if (seen.has(gi) || board[gi][team.pot] !== null) continue;
+			if (ruleViolation(board[gi], team)) continue;
+			seen.add(gi);
+			const seat = gi * POT_COUNT + team.pot;
+			const prev = owner.get(seat);
+			if (prev === undefined || assign(prev, seen)) {
+				owner.set(seat, i);
+				return true;
+			}
+		}
+		return false;
+	};
+	return teams.every((_, i) => assign(i, new Set()));
+}
+
 /** 남은 팀을 규칙대로 모두 넣을 수 있는지 (모든 조 유럽 1팀 이상 포함) */
 function canComplete(board: Board, queue: DrawTeam[], from = 0): boolean {
 	if (from === queue.length) return board.every(hasUefa);
@@ -132,6 +189,7 @@ function canComplete(board: Board, queue: DrawTeam[], from = 0): boolean {
 	}
 	const missing = board.filter((g) => !hasUefa(g)).length;
 	if (missing > uefaLeft) return false;
+	if (!canMatchPots(board, queue, from)) return false;
 
 	const team = queue[from];
 	for (let gi = 0; gi < GROUP_COUNT; gi++) {
@@ -164,7 +222,7 @@ export function runDraw(
 	edition: DrawEdition,
 	rng: Rng = Math.random,
 ): DrawResult {
-	const pots = buildPots(edition);
+	const pots = buildPots(edition, rng);
 	const board: Board = Array.from({ length: GROUP_COUNT }, () =>
 		Array<DrawTeam | null>(POT_COUNT).fill(null),
 	);

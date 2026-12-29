@@ -25,6 +25,7 @@ import {
 	DRAW_GROUP_NAMES,
 	type DrawSkip,
 	type DrawStep,
+	outOfConfTeams,
 	runDraw,
 	toPresetGroups,
 } from "../utils/draw";
@@ -388,6 +389,13 @@ export function DrawCeremony({
 	const drawnCount = Math.max(0, cursor - fixedCount);
 	const totalDraws = steps.length - fixedCount;
 
+	const basisKey = edition.seeds
+		? "draw.seedBasis"
+		: edition.confPots
+			? "draw.confBasis"
+			: "draw.rankingBasis";
+	const guests = outOfConfTeams(edition, result.pots);
+
 	let announce: string;
 	if (done) announce = t("draw.done");
 	else if (cursor === fixedCount && stage === "idle")
@@ -411,10 +419,18 @@ export function DrawCeremony({
 						{t("draw.title", { name: t(`preset.${edition.presetId}`) })}
 					</h2>
 					<p className="draw-basis">
-						{t("draw.rankingBasis", {
+						{t(basisKey, {
 							date: formatRankingDate(edition.rankingDate, locale),
 						})}
 					</p>
+					{guests.length > 0 && (
+						<p className="draw-basis">
+							{t("draw.potGuests", {
+								n: guests[0].pot + 1,
+								teams: guests.map((tm) => tName(tm.country)).join(", "),
+							})}
+						</p>
+					)}
 				</div>
 				<div className="draw-toolbar">
 					{!done ? (

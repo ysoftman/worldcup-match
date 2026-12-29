@@ -201,6 +201,10 @@ const ko: Dict = {
 
 	"draw.title": "{name} 조 추첨",
 	"draw.rankingBasis": "{date} FIFA 랭킹 기준 포트",
+	"draw.confBasis": "포트 1은 {date} FIFA 랭킹, 포트 2~4는 대륙 기준",
+	"draw.seedBasis":
+		"포트 1은 FIFA 랭킹과 지난 월드컵 성적, 포트 2~4는 대륙 기준",
+	"draw.potGuests": "유럽이 8팀을 넘어 포트 {n}에 배정된 팀: {teams}",
 	"draw.presenter": "추첨 사회자",
 	"draw.pause": "일시정지",
 	"draw.resume": "계속",
@@ -396,6 +400,12 @@ const en: Dict = {
 
 	"draw.title": "{name} Draw",
 	"draw.rankingBasis": "Pots by the FIFA ranking of {date}",
+	"draw.confBasis":
+		"Pot 1 by the FIFA ranking of {date}, pots 2–4 by confederation",
+	"draw.seedBasis":
+		"Pot 1 by FIFA ranking and past World Cup results, pots 2–4 by confederation",
+	"draw.potGuests":
+		"Placed in pot {n} because Europe had more than 8 teams: {teams}",
 	"draw.presenter": "Draw host",
 	"draw.pause": "Pause",
 	"draw.resume": "Resume",
@@ -592,6 +602,10 @@ const ja: Dict = {
 
 	"draw.title": "{name} 組み合わせ抽選",
 	"draw.rankingBasis": "{date}のFIFAランキングでポット分け",
+	"draw.confBasis": "ポット1は{date}のFIFAランキング、ポット2〜4は大陸別",
+	"draw.seedBasis":
+		"ポット1はFIFAランキングと過去のワールドカップ成績、ポット2〜4は大陸別",
+	"draw.potGuests": "欧州が8チームを超えたためポット{n}に入ったチーム：{teams}",
 	"draw.presenter": "抽選の司会者",
 	"draw.pause": "一時停止",
 	"draw.resume": "再開",
@@ -786,6 +800,9 @@ const cn: Dict = {
 
 	"draw.title": "{name} 分组抽签",
 	"draw.rankingBasis": "按{date}FIFA排名分档",
+	"draw.confBasis": "第1档按{date}FIFA排名，第2至4档按大洲划分",
+	"draw.seedBasis": "第1档按FIFA排名和往届世界杯成绩，第2至4档按大洲划分",
+	"draw.potGuests": "因欧洲球队超过8支而编入第{n}档：{teams}",
 	"draw.presenter": "抽签主持人",
 	"draw.pause": "暂停",
 	"draw.resume": "继续",
@@ -982,6 +999,12 @@ const fr: Dict = {
 
 	"draw.title": "Tirage au sort — {name}",
 	"draw.rankingBasis": "Chapeaux selon le classement FIFA de {date}",
+	"draw.confBasis":
+		"Chapeau 1 selon le classement FIFA de {date}, chapeaux 2 à 4 par confédération",
+	"draw.seedBasis":
+		"Chapeau 1 selon le classement FIFA et les Coupes du Monde passées, chapeaux 2 à 4 par confédération",
+	"draw.potGuests":
+		"Dans le chapeau {n} car l'Europe comptait plus de 8 équipes : {teams}",
 	"draw.presenter": "Présentateur du tirage",
 	"draw.pause": "Pause",
 	"draw.resume": "Reprendre",
